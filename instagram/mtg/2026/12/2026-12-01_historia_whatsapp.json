@@ -1,0 +1,14 @@
+{
+  "etiqueta": "WhatsApp · Pros y contras",
+  "gancho": "¿Un agente de IA que [[atienda tu WhatsApp]] las 24 horas?",
+  "puntos_etiqueta": "Qué conviene saber",
+  "puntos": [
+    {"t": "Responde al instante", "s": "También de noche y el fin de semana"},
+    {"t": "Agenda y toma pedidos", "s": "Sin cargarle más trabajo a tu equipo"},
+    {"t": "Siempre con una persona", "s": "El 87% de los clientes la quiere tener a mano"}
+  ],
+  "remate": "Bien configurado, [[suma]]. Mal hecho, [[espanta]].",
+  "fuente": "Meta, 03/06/2026 · Gartner, 04/08/2026",
+  "cierre": "Te ayudamos a sumar un [[agente de IA]] a tu WhatsApp, paso a paso.",
+  "musica": "progression-pulse"
+}
