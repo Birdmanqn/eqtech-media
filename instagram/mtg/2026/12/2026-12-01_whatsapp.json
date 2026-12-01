@@ -1,0 +1,19 @@
+{
+  "slides": [
+    {"tipo": "portada", "tag": "WhatsApp · Pros y contras",
+     "titulo": "Un agente de IA que [[atiende tu WhatsApp]]",
+     "sub": "Responde, agenda y toma pedidos a cualquier hora. ¿Conviene? Lo bueno y lo que hay que cuidar.",
+     "swipe": "Deslizá para ver los pros y contras →"},
+    {"tag": "Qué es", "titulo": "Ya lo usan [[más de 1 millón]] de empresas",
+     "textos": ["Meta habilitó para empresas de todo el mundo su **agente de IA para WhatsApp Business**: contesta preguntas sobre tu negocio, recomienda productos del catálogo, agenda turnos y filtra consultas.",
+                "Arrancar es **gratis**. Meta ya avisó que más adelante va a ser parte de una **suscripción paga**."],
+     "fuente": "Meta, 03/06/2026"},
+    {"tag": "Pros y contras", "titulo": "Lo [[bueno]] y lo que hay que [[cuidar]]",
+     "proscontras": {"pros": ["Responde al instante, también de noche y el fin de semana", "Te saca de encima las preguntas repetidas", "Ordena pedidos y turnos sin cargar a nadie"],
+                     "contras": ["Si no sabe, puede inventar una respuesta", "Necesita información actualizada y revisión", "Mal configurado, espanta clientes"]},
+     "nota": "El 87% de los clientes dice que, si una empresa usa IA para atender, tiene que dar la opción de hablar con una persona.",
+     "fuente": "Gartner, 04/08/2026"},
+    {"tag": "Qué hacer", "titulo": "Cómo [[arrancar bien]]",
+     "lista": ["Empezá por las 10 preguntas que más te hacen", "Dejá siempre la opción de hablar con una persona", "Revisá las conversaciones las primeras semanas", "Medí tiempo de respuesta y consultas resueltas"]}
+  ]
+}
