@@ -1,0 +1,13 @@
+{
+  "etiqueta": "Noticia · Datos",
+  "gancho": "Quebró una app de IA y [[sus chats salen a remate]]",
+  "puntos_etiqueta": "Qué conviene saber",
+  "puntos": [
+    {"t": "21 millones de cuentas", "s": "Chats, IP y ubicación, a la venta"},
+    {"t": "42 fiscales en contra", "s": "El comprador no respetaría la privacidad"},
+    {"t": "Cuidá lo que pegás", "s": "Nada de claves, clientes ni contratos"}
+  ],
+  "remate": "Usá IA [[con contrato empresarial]].",
+  "fuente": "TechCrunch, 01/12/2026",
+  "cierre": "Te ayudamos a [[cuidar tus datos]]."
+}
