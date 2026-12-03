@@ -1,0 +1,13 @@
+{
+  "etiqueta": "IA en tu empresa · Mantenimiento",
+  "gancho": "¿Y si la máquina te avisa [[antes de que falle]]?",
+  "puntos_etiqueta": "Cómo funciona",
+  "puntos": [
+    {"t": "Señales a tiempo", "s": "Vibración, temperatura y horas de uso"},
+    {"t": "La IA las mira", "s": "Avisa cuando algo sale de lo normal"},
+    {"t": "Pocos lo aplican", "s": "67% lo explora, solo 13% lo usa"}
+  ],
+  "remate": "Planificá [[en vez de correr]].",
+  "fuente": "Fracttal vía Interempresas, 17/09/2026",
+  "cierre": "Te ayudamos a [[dar el primer paso]]."
+}
