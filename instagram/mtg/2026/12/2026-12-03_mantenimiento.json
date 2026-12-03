@@ -1,0 +1,51 @@
+{
+  "slides": [
+    {
+      "tipo": "portada",
+      "tag": "Industria · IA en tu empresa",
+      "titulo": "IA que avisa [[antes de que el equipo falle]]",
+      "sub": "Mantenimiento predictivo: cómo funciona, por dónde empezar y cómo lo encaramos en MTG.",
+      "swipe": "Deslizá para ver el paso a paso →"
+    },
+    {
+      "tag": "Qué es",
+      "titulo": "Del arreglo de urgencia al [[aviso a tiempo]]",
+      "textos": [
+        "Los equipos dan señales antes de romperse: **vibración, temperatura, consumo, horas de uso**. La IA mira esos datos todos los días y avisa cuando algo se sale de lo normal.",
+        "Así el mantenimiento se planifica, en vez de correr cuando la máquina ya paró."
+      ],
+      "stats": [
+        {
+          "n": "67%",
+          "l": "ya la usa, la prueba o la planea"
+        },
+        {
+          "n": "13%",
+          "l": "la tiene funcionando en el día a día"
+        }
+      ],
+      "fuente": "Fracttal (más de 2.000 profesionales), vía Interempresas, 17/09/2026"
+    },
+    {
+      "tag": "Paso a paso",
+      "titulo": "Cómo lo [[encaramos en MTG]]",
+      "lista": [
+        "Vemos cómo trabaja hoy tu equipo de mantenimiento",
+        "Elegimos uno o dos equipos críticos y juntamos sus datos",
+        "Sumamos alertas sin cortar la operación",
+        "Medimos paradas evitadas y ajustamos"
+      ],
+      "nota": "La principal traba no es la desconfianza (7%): es la falta de datos y de gente que sepa usarlos.",
+      "fuente": "Fracttal, vía Interempresas, 17/09/2026"
+    },
+    {
+      "tag": "Qué hacer",
+      "titulo": "Para [[arrancar]] esta semana",
+      "lista": [
+        "Anotá qué equipos te frenan la operación si fallan",
+        "Revisá qué datos ya registrás (horas, fallas, sensores)",
+        "Empezá por un piloto chico y medible"
+      ]
+    }
+  ]
+}
