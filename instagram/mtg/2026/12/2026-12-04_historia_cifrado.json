@@ -1,0 +1,13 @@
+{
+  "etiqueta": "Noticia · Seguridad",
+  "gancho": "Google, Microsoft y Apple piden [[cambiar el cifrado]]",
+  "puntos_etiqueta": "Qué pasó",
+  "puntos": [
+    {"t": "Aviso conjunto", "s": "NSA, CISA y las grandes de la IA"},
+    {"t": "Cifrado post-cuántico", "s": "Nuevos estándares de NIST, cuanto antes"},
+    {"t": "No es urgente hoy", "s": "Pero el cambio lleva tiempo"}
+  ],
+  "remate": "Mejor [[empezar antes]].",
+  "fuente": "Fortune, 03/12/2026",
+  "cierre": "Te ayudamos a [[revisar tu cifrado]]."
+}
