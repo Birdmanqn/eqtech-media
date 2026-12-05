@@ -1,0 +1,30 @@
+{
+  "seg_por_placa": 6.5,
+  "placas": [
+    {"tag": "HISTORIA BITCOIN",
+     "bloques": [
+       {"tipo": "titulo", "lineas": [["¿Bitcoin a cero?", "iv"], ["Satoshi ya lo", "gold"], ["había pensado.", "gold"]], "paso": 0},
+       {"tipo": "texto", "t": "En 2010, Satoshi Nakamoto analizó qué pasaría si el algoritmo de Bitcoin llegara a verse comprometido.", "paso": 1},
+       {"tipo": "texto", "t": "Hace ya 16 años.", "color": "champ", "paso": 2}
+     ]},
+    {"tag": "SUS DOS ESCENARIOS",
+     "bloques": [
+       {"tipo": "titulo", "lineas": [["¿Y si el hash", "iv"], ["falla?", "gold"]], "size": 88, "paso": 0},
+       {"tipo": "tarjeta", "n": "1", "t": "Falla repentina", "d": "Preservar el último estado legítimo de la blockchain y seguir con un nuevo algoritmo de hash.", "paso": 1},
+       {"tipo": "tarjeta", "n": "2", "t": "Debilitamiento gradual", "d": "Actualizar la red de forma ordenada, antes de que se vuelva vulnerable.", "paso": 2}
+     ],
+     "fuente": "Fuente: Satoshi Nakamoto, foro Bitcointalk, 14/06/2010."},
+    {"tag": "DISEÑO",
+     "bloques": [
+       {"tipo": "titulo", "lineas": [["Pensado para", "iv"], ["evolucionar.", "gold"]], "paso": 0},
+       {"tipo": "texto", "t": "Bitcoin no fue diseñado para depender de la misma criptografía para siempre: puede actualizarse y adaptarse a los avances tecnológicos.", "paso": 1},
+       {"tipo": "cita", "t": "If the hash breakdown came gradually, we could transition to a new hash in an orderly way.", "autor": "Satoshi Nakamoto, 2010", "paso": 2}
+     ]},
+    {"tag": "16 AÑOS DESPUÉS",
+     "bloques": [
+       {"tipo": "titulo", "lineas": [["Un escenario", "iv"], ["ya contemplado.", "gold"]], "size": 90, "paso": 0},
+       {"tipo": "texto", "t": "Hoy hay quienes venden por pánico ante un riesgo que Satoshi ya había analizado en los primeros días de la red.", "paso": 1},
+       {"tipo": "texto", "t": "La capacidad de adaptación es parte del diseño original de Bitcoin.", "color": "champ", "paso": 2}
+     ]}
+  ]
+}
