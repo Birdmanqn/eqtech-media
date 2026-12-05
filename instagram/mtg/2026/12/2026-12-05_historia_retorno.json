@@ -1,0 +1,22 @@
+{
+  "etiqueta": "Dato · Estudio",
+  "gancho": "¿La IA rinde? Para el [[64% de las empresas]], sí",
+  "puntos_etiqueta": "Qué dice el estudio",
+  "puntos": [
+    {
+      "t": "Sube año a año",
+      "s": "42% en 2024, 54% en 2025, 64% hoy"
+    },
+    {
+      "t": "Datos en orden",
+      "s": "Con datos listos, fallan la mitad"
+    },
+    {
+      "t": "Reglas claras",
+      "s": "Con control, 76% ve retorno"
+    }
+  ],
+  "remate": "La clave: [[datos y reglas]].",
+  "fuente": "Kyndryl, vía CXOToday, 01/12/2026",
+  "cierre": "Te ayudamos a [[ordenar tus datos]] antes de sumar IA."
+}
