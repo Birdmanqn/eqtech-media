@@ -8,7 +8,7 @@ Genera <salida>_N.jpg (una placa final por pantalla), <salida>.mp4 y <salida>_vi
 historia.json:
 {
   "seg_por_placa": 6.5,
-  "musica": "tools/eqtech_assets/musica/archivo.wav",   (opcional; si falta, se sintetiza una)
+  "musica": "tools/eqtech_assets/musica/archivo.mp3",   (opcional; por defecto digital-corporate-technology; "sintetizada" = pad propio)
   "placas": [
     {"tag": "HISTORIA BITCOIN",
      "bloques": [
@@ -28,7 +28,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 W, H = 1080, 1920
-BG = (13, 14, 17); CARD = (24, 26, 32); GOLD = (201, 162, 39); CHAMP = (231, 211, 160)
+BG = (14, 15, 18); CARD = (24, 26, 32); GOLD = (201, 162, 39); CHAMP = (231, 211, 160)
 IV = (244, 241, 234); MUT = (165, 160, 150); DIM = (112, 109, 104); LINE = (44, 46, 54)
 COL = {"iv": IV, "gold": GOLD, "champ": CHAMP, "mut": MUT}
 F = "/usr/share/fonts/opentype/inter/"
@@ -58,11 +58,18 @@ def fondo():
     return im
 
 
-def logo(d, y=230):
-    for i, h in enumerate([48, 84, 120]):
-        d.rounded_rectangle([X0 + i * 40, y - h, X0 + 28 + i * 40, y], radius=5, fill=GOLD)
-    d.text((X0 + 134, y - 118), "EQTech", font=font("Inter-Bold.otf", 64), fill=IV)
-    d.text((X0 + 136, y - 40), "INVESTMENTS", font=font("Inter-Medium.otf", 28), fill=GOLD)
+ASSETS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "eqtech_assets")
+LOGO = os.path.join(ASSETS, "EQTech_logo_horizontal_color-fondo-oscuro_1024px.png")
+MUSICA_DEF = os.path.join(ASSETS, "musica", "yourtunes-digital-corporate-technology-135523.mp3")
+
+
+def logo(im, y=110):
+    """Logo oficial del kit (horizontal, color, fondo oscuro), sin escalar fuera de proporción."""
+    lg = Image.open(LOGO).convert("RGBA")
+    lg = lg.crop(lg.getbbox())
+    w = 400
+    lg = lg.resize((w, int(lg.height * w / lg.width)), Image.LANCZOS)
+    im.paste(lg, (X0, y), lg)
 
 
 def pie(d, fuente):
@@ -121,8 +128,8 @@ def bloque(d, b, y):
 
 def placa(p, paso):
     im = fondo()
+    logo(im)
     d = ImageDraw.Draw(im)
-    logo(d)
     # centra verticalmente el contenido entre el logo y el pie
     dummy = ImageDraw.Draw(Image.new("RGB", (W, H)))
     alto = (130 if p.get("tag") else 0)
@@ -202,7 +209,9 @@ def main(cfg_path, salida):
         placa(p, pasos - 1).convert("RGB").save(f"{salida}_{i}.jpg", "JPEG", quality=92)
     xf = 0.45
     total = sum(d for _, d in clips)
-    mus = cfg.get("musica")
+    mus = cfg.get("musica") or (MUSICA_DEF if os.path.exists(MUSICA_DEF) else None)
+    if cfg.get("musica") == "sintetizada":
+        mus = None
     if not mus:
         mus = f"{tmp}/musica.wav"
         musica(mus, total + 1)
