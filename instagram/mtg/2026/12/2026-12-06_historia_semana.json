@@ -1,0 +1,22 @@
+{
+  "etiqueta": "La semana en IA",
+  "gancho": "Lo que pasó en IA y [[le importa a tu empresa]]",
+  "puntos_etiqueta": "Lo que pasó",
+  "puntos": [
+    {
+      "t": "IA con tope de gasto",
+      "s": "AWS limita el gasto por área"
+    },
+    {
+      "t": "Traducción en vivo",
+      "s": "Google, más de 70 idiomas"
+    },
+    {
+      "t": "Robo de datos con IA",
+      "s": "DoorDash: un mes de intrusos"
+    }
+  ],
+  "remate": "Más IA, más [[cuidado]].",
+  "fuente": "Amazon, Google y SecurityWeek, 01 al 04/12/2026",
+  "cierre": "Te ayudamos a usar la IA [[con control]]."
+}
