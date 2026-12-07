@@ -1,0 +1,13 @@
+{
+  "etiqueta": "Noticia · Seguridad",
+  "gancho": "El FBI avisa: ya hay [[ataques hechos por IA]]",
+  "puntos_etiqueta": "Qué puertas cerrar",
+  "puntos": [
+    {"t": "Lo expuesto", "s": "VPN, webmail y accesos remotos"},
+    {"t": "Doble verificación", "s": "En correo, nube y accesos"},
+    {"t": "Todo actualizado", "s": "Firewall, routers y servidores"}
+  ],
+  "remate": "No se cansa. [[Cerrá puertas.]]",
+  "fuente": "Bloomberg, 05/12/2026",
+  "cierre": "Revisamos qué tiene [[abierto tu empresa]]."
+}
