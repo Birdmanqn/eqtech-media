@@ -1,0 +1,19 @@
+{
+  "slides": [
+    {"tipo": "portada", "tag": "Pros y contras · Reuniones",
+     "titulo": "La IA que [[toma nota]] en tus reuniones",
+     "sub": "Graba, transcribe y resume sola. Ahorra horas, pero también trae riesgos que conviene conocer antes de activarla.",
+     "swipe": "Deslizá para ver pros y contras →"},
+    {"tag": "Qué es", "titulo": "Un [[asistente]] que se suma a la llamada",
+     "textos": ["Se conecta a Zoom, Meet o Teams, graba la conversación y al terminar manda un **resumen con tareas y responsables**."],
+     "stats": [{"n": "33%", "l": "de los trabajadores en EE.UU. ya tuvo uno en sus reuniones"}, {"n": "65%", "l": "de ellos no siempre fue consultado antes de ser grabado"}],
+     "fuente": "Encuesta Kolmogorov Law / Pollfish, vía Stacker, 16/07/2026"},
+    {"tag": "Pros y contras", "titulo": "Lo [[bueno]] y lo que hay que cuidar",
+     "proscontras": {"pros": ["Nadie pierde tiempo tomando notas", "Resumen y tareas al terminar", "El que faltó se pone al día en minutos"],
+                     "contras": ["Graba sin que todos sepan", "Se le escapan errores y matices", "Charlas sensibles en servidores de terceros"]},
+     "nota": "En EE.UU. un juez dejó avanzar una demanda contra Otter.ai por grabar sin consentimiento.",
+     "fuente": "UC Today, 18/08/2026"},
+    {"tag": "Qué hacer", "titulo": "Usala, pero con [[reglas claras]]",
+     "lista": ["Elegí una sola herramienta y bloqueá las que se instalan solas", "Avisá al inicio y pedí permiso a los externos", "No la uses en temas de personal, legales o clientes sensibles", "Revisá el resumen antes de compartirlo"]}
+  ]
+}
