@@ -1,0 +1,13 @@
+{
+  "etiqueta": "Pros y contras · Reuniones",
+  "gancho": "¿Hay una IA que [[toma nota]] en tus reuniones?",
+  "puntos_etiqueta": "Antes de activarla",
+  "puntos": [
+    {"t": "Ahorra tiempo", "s": "Resumen y tareas al terminar"},
+    {"t": "Pedí permiso", "s": "65% no fue consultado antes"},
+    {"t": "Reglas claras", "s": "Nada sensible en la grabación"}
+  ],
+  "remate": "Útil, pero [[con reglas.]]",
+  "fuente": "Kolmogorov Law vía Stacker, 16/07/2026",
+  "cierre": "Te ayudamos a [[usarla con reglas]]."
+}
