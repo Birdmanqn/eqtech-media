@@ -1,0 +1,13 @@
+{
+  "etiqueta": "Noticia · Seguridad",
+  "gancho": "Microsoft corrigió [[más de 1.300 fallas]] en un mes",
+  "puntos_etiqueta": "Qué hacer esta semana",
+  "puntos": [
+    {"t": "Actualizá ya", "s": "Equipos y servidores, sin esperar"},
+    {"t": "Exchange propio", "s": "Aplicá la protección de Microsoft"},
+    {"t": "Que nada quede afuera", "s": "Revisá cada notebook y PC"}
+  ],
+  "remate": "La IA acelera los ataques: [[actualizá rápido.]]",
+  "fuente": "Cisco Talos, 08/12/2026",
+  "cierre": "Mantenemos tu empresa [[al día]]."
+}
