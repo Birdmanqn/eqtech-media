@@ -1,0 +1,39 @@
+{
+  "seg_por_placa": 6.5,
+  "musica": "tools/eqtech_assets/musica/spoot-soft-corporate-12038.mp3",
+  "placas": [
+    {"tag": "BITCOIN Y LO CUÁNTICO",
+     "bloques": [
+       {"tipo": "titulo", "lineas": [["¿Una computadora", "iv"], ["cuántica puede", "iv"], ["hackear Bitcoin", "iv"], ["hoy?", "gold"]], "size": 90, "paso": 0},
+       {"tipo": "texto", "t": "No. Ninguna máquina que exista hoy puede hacerlo.", "color": "champ", "paso": 1},
+       {"tipo": "texto", "t": "Te contamos qué dicen los datos verificados.", "paso": 2}
+     ]},
+    {"tag": "LOS NÚMEROS",
+     "bloques": [
+       {"tipo": "titulo", "lineas": [["La distancia", "iv"], ["es enorme.", "gold"]], "paso": 0},
+       {"tipo": "tarjeta", "n": "1", "t": "Lo que haría falta", "d": "Entre 1.200 y 1.450 qubits lógicos, según Google Quantum AI (marzo 2026).", "paso": 1},
+       {"tipo": "tarjeta", "n": "2", "t": "Lo que existe hoy", "d": "Los récords no llegan a 100 qubits lógicos. El chip Willow de Google tiene 105 qubits físicos.", "paso": 2}
+     ],
+     "fuente": "Fuente: Google Quantum AI, 31/03/2026."},
+    {"tag": "NO ES SOLO BITCOIN",
+     "bloques": [
+       {"tipo": "titulo", "lineas": [["La misma", "iv"], ["criptografía", "iv"], ["protege la web", "gold"], ["y la banca.", "gold"]], "size": 88, "paso": 0},
+       {"tipo": "texto", "t": "Por eso el NIST de EE.UU. fijó un calendario para todos: esa criptografía queda desaconsejada después de 2030.", "paso": 1},
+       {"tipo": "texto", "t": "Es una migración global, no un problema exclusivo de Bitcoin.", "color": "champ", "paso": 2}
+     ],
+     "fuente": "Fuente: NIST IR 8547, octubre 2026."},
+    {"tag": "BITCOIN YA SE MUEVE",
+     "bloques": [
+       {"tipo": "titulo", "lineas": [["El trabajo", "iv"], ["ya empezó.", "gold"]], "paso": 0},
+       {"tipo": "tarjeta", "n": "1", "t": "Pruebas en la red", "d": "Pools como Foundry USA, F2Pool, AntPool y ViaBTC ya minaron transacciones de prueba resistentes a lo cuántico.", "paso": 1},
+       {"tipo": "tarjeta", "n": "2", "t": "Propuestas formales", "d": "Nueve desarrolladores, entre ellos Pieter Wuille, presentarán propuestas a fines de enero de 2027.", "paso": 2}
+     ],
+     "fuente": "Fuentes: Espresso Systems (PQSB); lista bitcoindev, 03/12/2026."},
+    {"tag": "EN CONTEXTO",
+     "bloques": [
+       {"tipo": "titulo", "lineas": [["Es una prueba,", "iv"], ["no una adopción.", "gold"]], "size": 88, "paso": 0},
+       {"tipo": "texto", "t": "Estas transacciones ocupan unas 10 veces más espacio y su código todavía no tiene auditoría.", "paso": 1},
+       {"tipo": "texto", "t": "El camino recién empieza, pero ya está en marcha.", "color": "champ", "paso": 2}
+     ]}
+  ]
+}

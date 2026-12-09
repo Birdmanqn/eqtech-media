@@ -1,0 +1,18 @@
+¿Qué tan cerca está el riesgo cuántico para Bitcoin? 🔐
+
+Esta semana, varios de los pools de minería más grandes (Foundry USA, F2Pool, AntPool, ViaBTC, MARA y Luxor) incluyeron transacciones de prueba resistentes a la computación cuántica, usando PQSB, el método que Espresso Systems presentó el 4 de diciembre. No requirió cambiar el protocolo de Bitcoin.
+
+En contexto:
+🔹 Es una prueba, no una adopción: Bitquery contó 228 transacciones entre el 30/11 y el 6/12, por menos de USD 1.000 en total. Ocupan unas 10 veces más espacio y el código no tiene auditoría externa.
+🔹 Según Google Quantum AI (marzo 2026), romper la firma de Bitcoin requeriría entre 1.200 y 1.450 qubits lógicos. Los récords actuales no llegan a 100.
+🔹 El estudio más reciente de Google (8/12, todavía sin revisión de pares) supone máquinas tolerantes a fallas y una red cuántica que hoy no existen.
+🔹 La misma criptografía protege la web y la banca. El NIST de EE.UU. la desaconseja después de 2030 y la deja fuera de sus estándares después de 2035: es una migración global.
+🔹 Nueve desarrolladores de Bitcoin, entre ellos Pieter Wuille y Matt Corallo, se comprometieron a presentar propuestas post-cuánticas a fines de enero de 2027.
+
+Un riesgo real, que se está atendiendo con tiempo. Seguimos informándote con datos.
+
+Fuentes: Espresso Systems, Bitquery, Google Quantum AI, NIST IR 8547, lista bitcoindev.
+
+#Bitcoin #BTC #ComputacionCuantica #Criptomonedas #EQTech
+
+⚠ Contenido informativo. No constituye recomendación de inversión.

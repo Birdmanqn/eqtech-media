@@ -1,0 +1,270 @@
+{
+ "slides": [
+  {
+   "tag": "BITCOIN Y LO CUÁNTICO",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "¿Qué tan cerca",
+       "iv"
+      ],
+      [
+       "está el riesgo",
+       "iv"
+      ],
+      [
+       "cuántico?",
+       "gold"
+      ]
+     ],
+     "size": 92
+    },
+    {
+     "tipo": "texto",
+     "t": "Lo que dicen los datos verificados, sin ruido.",
+     "color": "champ"
+    }
+   ]
+  },
+  {
+   "tag": "LA NOTICIA",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Transacciones",
+       "iv"
+      ],
+      [
+       "resistentes a lo",
+       "iv"
+      ],
+      [
+       "cuántico, en la red.",
+       "gold"
+      ]
+     ],
+     "size": 76
+    },
+    {
+     "tipo": "texto",
+     "t": "El 4/12, Espresso Systems presentó PQSB: un método que usa las reglas actuales de Bitcoin, sin cambiar el protocolo.",
+     "size": 40,
+     "wrap": 40
+    },
+    {
+     "tipo": "texto",
+     "t": "Foundry USA, F2Pool, AntPool, ViaBTC, MARA y Luxor ya minaron transacciones de prueba.",
+     "size": 40,
+     "wrap": 40,
+     "color": "champ"
+    }
+   ],
+   "fuente": "Fuentes: Espresso Systems; Bitquery; Crypto Briefing, 07/12/2026."
+  },
+  {
+   "tag": "EN CONTEXTO",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Es una prueba,",
+       "iv"
+      ],
+      [
+       "no una adopción.",
+       "gold"
+      ]
+     ],
+     "size": 80
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "1",
+     "t": "Pocas y chicas",
+     "d": "Bitquery contó 228 entre el 30/11 y el 6/12, por menos de USD 1.000 en total."
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "2",
+     "t": "Experimental",
+     "d": "Ocupan unas 10 veces más espacio y el código no tiene auditoría externa."
+    }
+   ],
+   "fuente": "Fuentes: Bitquery; Espresso Systems."
+  },
+  {
+   "tag": "LOS NÚMEROS",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "La distancia",
+       "iv"
+      ],
+      [
+       "es enorme.",
+       "gold"
+      ]
+     ],
+     "size": 76
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "1",
+     "t": "Lo que haría falta",
+     "d": "1.200 a 1.450 qubits lógicos para romper la firma de Bitcoin."
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "2",
+     "t": "Lo que existe hoy",
+     "d": "Los récords no llegan a 100 qubits lógicos. Willow (Google): 105 físicos."
+    }
+   ],
+   "fuente": "Fuente: Google Quantum AI, 31/03/2026."
+  },
+  {
+   "tag": "EL ESTUDIO MÁS RECIENTE",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Máquinas que",
+       "iv"
+      ],
+      [
+       "todavía no existen.",
+       "gold"
+      ]
+     ],
+     "size": 80
+    },
+    {
+     "tipo": "texto",
+     "t": "Un preprint de Google del 8/12 modela un ataque con 13 computadoras cuánticas conectadas en red.",
+     "size": 40,
+     "wrap": 40
+    },
+    {
+     "tipo": "texto",
+     "t": "Supone máquinas tolerantes a fallas que no existen y una red cuántica que sus propios autores llaman un desafío sin resolver.",
+     "size": 40,
+     "wrap": 40,
+     "color": "champ"
+    }
+   ],
+   "fuente": "Fuente: Khattar, Gidney y otros (Google Quantum AI), arXiv, 08/12/2026."
+  },
+  {
+   "tag": "NO ES SOLO BITCOIN",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "La misma criptografía",
+       "iv"
+      ],
+      [
+       "protege la web",
+       "gold"
+      ],
+      [
+       "y la banca.",
+       "gold"
+      ]
+     ],
+     "size": 74
+    },
+    {
+     "tipo": "texto",
+     "t": "Curvas elípticas y RSA aseguran las conexiones web (TLS) y las firmas digitales en todo el mundo.",
+     "size": 40,
+     "wrap": 40
+    },
+    {
+     "tipo": "texto",
+     "t": "El NIST de EE.UU. las desaconseja después de 2030 y las deja fuera de sus estándares después de 2035.",
+     "size": 40,
+     "wrap": 40,
+     "color": "champ"
+    }
+   ],
+   "fuente": "Fuente: NIST IR 8547, versión final, 27/10/2026."
+  },
+  {
+   "tag": "BITCOIN YA SE PREPARA",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "El trabajo",
+       "iv"
+      ],
+      [
+       "ya empezó.",
+       "gold"
+      ]
+     ],
+     "size": 76
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "1",
+     "t": "Propuestas formales",
+     "d": "Nueve desarrolladores, como Pieter Wuille, las presentarán a fines de enero de 2027."
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "2",
+     "t": "Varias vías en prueba",
+     "d": "Además de PQSB, StarkWare y Fireblocks probaron métodos propios en la red real."
+    }
+   ],
+   "fuente": "Fuentes: lista bitcoindev, 03/12/2026; Crypto Briefing, 09/12/2026."
+  },
+  {
+   "tag": "EN RESUMEN",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Un riesgo real,",
+       "iv"
+      ],
+      [
+       "que se está",
+       "gold"
+      ],
+      [
+       "atendiendo.",
+       "gold"
+      ]
+     ],
+     "size": 84
+    },
+    {
+     "tipo": "texto",
+     "t": "Hoy no existe una computadora capaz de romper Bitcoin, y la red ya trabaja en su actualización.",
+     "size": 40,
+     "wrap": 40
+    },
+    {
+     "tipo": "texto",
+     "t": "Seguimos informándote con datos.",
+     "size": 40,
+     "color": "champ"
+    }
+   ]
+  }
+ ]
+}
