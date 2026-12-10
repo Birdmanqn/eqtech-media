@@ -1,0 +1,14 @@
+{
+  "fecha": "Jueves 10 de diciembre de 2026",
+  "precios": [{"sym": "BTC", "precio": "$47.814", "cambio": "-1,6% 24 h"},
+              {"sym": "ETH", "precio": "$1.465", "cambio": "+1,4% 24 h"}],
+  "titulo_items": "Lo que movió al mercado",
+  "items": [
+    {"t": "Fed", "d": "Subió la tasa 0,25 pp, a 4%–4,25%, por unanimidad. La mediana de proyecciones para 2027 quedó en 4,6%."},
+    {"t": "Bitcoin", "d": "Llegó a superar los US$ 51.000 antes del anuncio y después volvió a la zona de US$ 48.000."},
+    {"t": "ETF", "d": "Los ETF spot de bitcoin sumaron entradas netas por US$ 809 M entre el 7 y el 9 de diciembre (SoSoValue)."},
+    {"t": "Liquidaciones", "d": "US$ 657 M en posiciones apalancadas cerradas en 24 h, de las cuales US$ 399 M fueron en BTC (CoinGlass)."},
+    {"t": "Hoy", "d": "Se publica el IPC de noviembre de EE.UU., a las 10:30 (ART)."}
+  ],
+  "fuente": "Fuente de precios: CoinMarketCap, 10/12/2026, 07:52 (ART)."
+}
