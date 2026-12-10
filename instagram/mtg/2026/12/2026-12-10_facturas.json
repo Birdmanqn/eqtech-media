@@ -1,0 +1,46 @@
+{
+  "slides": [
+    {
+      "tipo": "portada",
+      "tag": "Administración · IA en tu empresa",
+      "titulo": "Facturas y pagos: [[la IA carga, vos decidís]]",
+      "sub": "Cómo usar IA para leer comprobantes y cruzar pagos con facturas, paso a paso.",
+      "swipe": "Deslizá para ver el paso a paso →"
+    },
+    {
+      "tag": "Qué es",
+      "titulo": "De la carga a mano al [[control al día]]",
+      "textos": [
+        "Facturas de proveedores por mail, comprobantes de transferencia, extractos del banco: la IA los lee, saca **fecha, CUIT, número e importe** y los carga en tu planilla o sistema.",
+        "Después cruza cada pago con su factura y te marca lo que no cierra: **pendientes, duplicados y diferencias**."
+      ],
+      "stats": [
+        {"n": "41,6%", "l": "de las pymes argentinas ya usa IA"},
+        {"n": "41,5%", "l": "de ellas la aplica en administración"}
+      ],
+      "fuente": "nadIA (CEPE Di Tella y Fundar), vía Perfil, 29/04/2026"
+    },
+    {
+      "tag": "Paso a paso",
+      "titulo": "Cómo lo [[encaramos en MTG]]",
+      "lista": [
+        "Vemos cómo circulan hoy tus facturas y pagos",
+        "Arrancamos por un solo circuito: proveedores o cobranzas",
+        "La IA carga y cruza; una persona revisa y aprueba",
+        "Medimos horas ahorradas y errores detectados"
+      ],
+      "nota": "El 57,4% de las pymes que usan IA no mide su impacto. Medir es lo que convierte una prueba en una mejora.",
+      "fuente": "nadIA (CEPE Di Tella y Fundar), vía Perfil, 29/04/2026"
+    },
+    {
+      "tag": "Qué hacer",
+      "titulo": "Para [[arrancar]] esta semana",
+      "lista": [
+        "Contá cuántas facturas y pagos cargan por mes",
+        "Juntá los comprobantes en una sola casilla o carpeta",
+        "Definí quién revisa lo que la IA marca",
+        "Poné una regla simple: qué datos se pueden subir a qué herramienta"
+      ]
+    }
+  ]
+}
