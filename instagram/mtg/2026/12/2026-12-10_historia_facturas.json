@@ -1,0 +1,13 @@
+{
+  "etiqueta": "IA en tu empresa · Administración",
+  "gancho": "¿Seguís cargando facturas [[a mano]]?",
+  "puntos_etiqueta": "Cómo funciona",
+  "puntos": [
+    {"t": "Lee comprobantes", "s": "Fecha, CUIT, número e importe"},
+    {"t": "Cruza pagos", "s": "Cada pago con su factura"},
+    {"t": "Marca lo raro", "s": "Pendientes, duplicados y diferencias"}
+  ],
+  "remate": "La IA carga. [[Vos decidís.]]",
+  "fuente": "nadIA (CEPE Di Tella y Fundar), vía Perfil, 29/04/2026",
+  "cierre": "Armamos tu circuito de facturas [[con IA, paso a paso]]."
+}
