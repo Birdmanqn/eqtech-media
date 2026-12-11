@@ -1,0 +1,176 @@
+{
+ "slides": [
+  {
+   "tag": "CRIPTO EN SIMPLE",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "¿Qué es",
+       "iv"
+      ],
+      [
+       "un ETF de",
+       "iv"
+      ],
+      [
+       "Bitcoin?",
+       "gold"
+      ]
+     ],
+     "size": 104
+    },
+    {
+     "tipo": "texto",
+     "t": "Lo escuchás todos los días en las noticias. Te lo explicamos en cinco pasos.",
+     "color": "champ"
+    }
+   ]
+  },
+  {
+   "tag": "LA IDEA",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Un fondo que",
+       "iv"
+      ],
+      [
+       "cotiza en bolsa.",
+       "gold"
+      ]
+     ],
+     "size": 88
+    },
+    {
+     "tipo": "texto",
+     "t": "ETF significa \"fondo cotizado\". Se compra y se vende como una acción, a través de un bróker.",
+     "size": 40,
+     "wrap": 40
+    },
+    {
+     "tipo": "texto",
+     "t": "Un ETF de Bitcoin al contado tiene bitcoin real y su valor sigue al precio de BTC.",
+     "size": 40,
+     "wrap": 40,
+     "color": "champ"
+    }
+   ]
+  },
+  {
+   "tag": "UN POCO DE HISTORIA",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Existen en EE.UU.",
+       "iv"
+      ],
+      [
+       "desde 2024.",
+       "gold"
+      ]
+     ],
+     "size": 86
+    },
+    {
+     "tipo": "texto",
+     "t": "El 10 de enero de 2024 la SEC, el regulador de EE.UU., aprobó los primeros 11 ETF de Bitcoin al contado.",
+     "size": 40,
+     "wrap": 40
+    }
+   ],
+   "fuente": "Fuente: The Block, 10/01/2024."
+  },
+  {
+   "tag": "LAS DIFERENCIAS",
+   "bloques": [
+    {
+     "tipo": "tarjeta",
+     "n": "1",
+     "t": "Custodia",
+     "d": "En el ETF la guarda el fondo. Si comprás directo, vos o tu exchange."
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "2",
+     "t": "Horario",
+     "d": "El ETF, en horario de bolsa. Bitcoin, las 24 horas."
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "3",
+     "t": "Costo",
+     "d": "El ETF cobra una comisión anual."
+    }
+   ]
+  },
+  {
+   "tag": "POR QUÉ IMPORTA",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Los flujos",
+       "iv"
+      ],
+      [
+       "son noticia.",
+       "gold"
+      ]
+     ],
+     "size": 92
+    },
+    {
+     "tipo": "texto",
+     "t": "Cuánta plata entra o sale de estos fondos se publica todos los días y el mercado lo sigue de cerca.",
+     "size": 40,
+     "wrap": 40
+    },
+    {
+     "tipo": "texto",
+     "t": "En noviembre de 2026 salieron unos USD 6.200 millones de los ETF de Bitcoin en EE.UU.",
+     "size": 40,
+     "wrap": 40,
+     "color": "champ"
+    }
+   ],
+   "fuente": "Fuente: CoinDesk con datos de SoSoValue, 10/12/2026."
+  },
+  {
+   "tag": "EN EQTECH",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Entender cómo",
+       "iv"
+      ],
+      [
+       "funciona algo",
+       "iv"
+      ],
+      [
+       "va primero.",
+       "gold"
+      ]
+     ],
+     "size": 88
+    },
+    {
+     "tipo": "texto",
+     "t": "¿Qué concepto de cripto te gustaría que expliquemos? Dejalo en los comentarios.",
+     "size": 42,
+     "wrap": 38,
+     "color": "champ"
+    }
+   ]
+  }
+ ]
+}

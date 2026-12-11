@@ -1,0 +1,17 @@
+{"seg_por_placa": 6.5,
+ "musica": "tools/eqtech_assets/musica/yourtunes-feel-the-touch-185374.mp3",
+ "placas": [
+  {"tag": "TU PLATA", "bloques": [
+    {"tipo": "titulo", "lineas": [["¿Qué hacés", "iv"], ["con tus", "iv"], ["ahorros?", "gold"]], "size": 104, "paso": 0},
+    {"tipo": "texto", "t": "Tres preguntas simples que a muchos nos cuesta contestar.", "color": "champ", "paso": 1}
+  ]},
+  {"tag": "RESPONDÉ EN 10 SEGUNDOS", "bloques": [
+    {"tipo": "tarjeta", "n": "1", "t": "¿Cuánto ahorraste este año?", "d": "Aunque sea aproximado.", "paso": 0},
+    {"tipo": "tarjeta", "n": "2", "t": "¿Para qué es esa plata?", "d": "Cada objetivo tiene su plazo.", "paso": 1},
+    {"tipo": "tarjeta", "n": "3", "t": "¿Cuánto aguantás sin cobrar?", "d": "Eso es tu fondo de emergencia.", "paso": 2}
+  ]},
+  {"tag": "EN EQTECH", "bloques": [
+    {"tipo": "titulo", "lineas": [["Ordenar la plata", "iv"], ["empieza por", "iv"], ["animarse a mirarla.", "gold"]], "size": 80, "paso": 0},
+    {"tipo": "texto", "t": "Mirá el carrusel completo en el perfil.", "color": "champ", "paso": 1}
+  ]}
+ ]}

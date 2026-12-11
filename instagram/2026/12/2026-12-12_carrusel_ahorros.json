@@ -1,0 +1,29 @@
+{"slides": [
+ {"tag": "TU PLATA", "bloques": [
+   {"tipo": "titulo", "lineas": [["¿Qué hacés", "iv"], ["con tus", "iv"], ["ahorros?", "gold"]], "size": 104},
+   {"tipo": "texto", "t": "Si la pregunta te incomoda, no sos el único. Probá contestar estas tres.", "color": "champ"}
+ ]},
+ {"tag": "PREGUNTA 1", "bloques": [
+   {"tipo": "titulo", "lineas": [["¿Sabés cuánto", "iv"], ["ahorraste", "iv"], ["este año?", "gold"]], "size": 88},
+   {"tipo": "texto", "t": "No hace falta el número exacto. Alcanza con saber si fue más o menos que el año pasado.", "size": 40, "wrap": 40},
+   {"tipo": "texto", "t": "Lo que no se mira, no se puede mejorar.", "size": 40, "wrap": 40, "color": "champ"}
+ ]},
+ {"tag": "PREGUNTA 2", "bloques": [
+   {"tipo": "titulo", "lineas": [["¿Para qué", "iv"], ["es esa plata?", "gold"]], "size": 92},
+   {"tipo": "texto", "t": "Un viaje, una casa, la tranquilidad de tener un respaldo. Cada objetivo tiene su plazo.", "size": 40, "wrap": 40},
+   {"tipo": "texto", "t": "Ahorro sin objetivo es el primero que se gasta cuando aparece una tentación.", "size": 40, "wrap": 40, "color": "champ"}
+ ]},
+ {"tag": "PREGUNTA 3", "bloques": [
+   {"tipo": "titulo", "lineas": [["Si mañana", "iv"], ["dejás de cobrar,", "iv"], ["¿cuánto aguantás?", "gold"]], "size": 80},
+   {"tipo": "texto", "t": "Esa plata tiene nombre: fondo de emergencia. Es lo que te deja decidir con calma cuando algo sale mal.", "size": 40, "wrap": 40},
+   {"tipo": "texto", "t": "Y va antes que cualquier inversión.", "size": 40, "wrap": 40, "color": "champ"}
+ ]},
+ {"tag": "LO EMOCIONAL", "bloques": [
+   {"tipo": "titulo", "lineas": [["No mirar", "iv"], ["también es", "iv"], ["una decisión.", "gold"]], "size": 92},
+   {"tipo": "texto", "t": "Muchas veces evitamos estas preguntas porque nos generan ansiedad. Pero la ansiedad baja cuando hay un plan, aunque sea simple.", "size": 40, "wrap": 40}
+ ]},
+ {"tag": "EN EQTECH", "bloques": [
+   {"tipo": "titulo", "lineas": [["Ordenar la plata", "iv"], ["empieza por", "iv"], ["animarse a mirarla.", "gold"]], "size": 80},
+   {"tipo": "texto", "t": "Si te costó contestar alguna, escribinos y lo charlamos.", "size": 42, "wrap": 38, "color": "champ"}
+ ]}
+]}

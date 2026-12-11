@@ -1,0 +1,18 @@
+{"seg_por_placa": 6.5,
+ "musica": "tools/eqtech_assets/musica/spoot-soft-corporate-12038.mp3",
+ "placas": [
+  {"tag": "CRIPTO EN SIMPLE", "bloques": [
+    {"tipo": "titulo", "lineas": [["¿Qué es", "iv"], ["un ETF de", "iv"], ["Bitcoin?", "gold"]], "size": 104, "paso": 0},
+    {"tipo": "texto", "t": "Un fondo que cotiza en bolsa y sigue el precio de BTC.", "color": "champ", "paso": 1}
+  ]},
+  {"tag": "EN 3 DATOS", "bloques": [
+    {"tipo": "tarjeta", "n": "1", "t": "Se compra con un bróker", "d": "Como una acción, en horario de bolsa.", "paso": 0},
+    {"tipo": "tarjeta", "n": "2", "t": "Tiene bitcoin real", "d": "Lo guarda un custodio del fondo.", "paso": 1},
+    {"tipo": "tarjeta", "n": "3", "t": "Existen desde 2024", "d": "La SEC aprobó los primeros 11 el 10/01/2024.", "paso": 2}
+  ],
+   "fuente": "Fuente: The Block, 10/01/2024."},
+  {"tag": "EN EQTECH", "bloques": [
+    {"tipo": "titulo", "lineas": [["Entender", "iv"], ["va primero.", "gold"]], "size": 96, "paso": 0},
+    {"tipo": "texto", "t": "Mirá el carrusel completo en el perfil.", "color": "champ", "paso": 1}
+  ]}
+ ]}
