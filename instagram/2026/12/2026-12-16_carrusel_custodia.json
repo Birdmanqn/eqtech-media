@@ -1,0 +1,175 @@
+{
+ "slides": [
+  {
+   "tag": "CRIPTO EN SIMPLE",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "¿Dónde están",
+       "iv"
+      ],
+      [
+       "tus cripto",
+       "iv"
+      ],
+      [
+       "de verdad?",
+       "gold"
+      ]
+     ],
+     "size": 96
+    },
+    {
+     "tipo": "texto",
+     "t": "Exchange o billetera propia: qué cambia en cada caso.",
+     "color": "champ"
+    }
+   ]
+  },
+  {
+   "tag": "LA CLAVE",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Quien tiene",
+       "iv"
+      ],
+      [
+       "la clave,",
+       "iv"
+      ],
+      [
+       "tiene la cripto.",
+       "gold"
+      ]
+     ],
+     "size": 88
+    },
+    {
+     "tipo": "texto",
+     "t": "Cada billetera tiene una clave privada. Es lo que permite mover los fondos.",
+     "size": 40,
+     "wrap": 40
+    },
+    {
+     "tipo": "texto",
+     "t": "La pregunta es quién la guarda: vos o alguien más.",
+     "color": "champ",
+     "size": 40,
+     "wrap": 40
+    }
+   ]
+  },
+  {
+   "tag": "OPCIÓN 1",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "En un exchange.",
+       "gold"
+      ]
+     ],
+     "size": 86
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "+",
+     "t": "Lo práctico",
+     "d": "Comprás, vendés y no tenés que guardar nada vos."
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "−",
+     "t": "El riesgo",
+     "d": "La clave la tiene la empresa. Si quiebra o la hackean, tus fondos dependen de ella."
+    }
+   ]
+  },
+  {
+   "tag": "OPCIÓN 2",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Billetera propia.",
+       "gold"
+      ]
+     ],
+     "size": 86
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "+",
+     "t": "El control",
+     "d": "La clave es tuya. Nadie más puede mover tus fondos."
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "−",
+     "t": "La responsabilidad",
+     "d": "Si perdés tu frase de recuperación, no hay a quién reclamarle."
+    }
+   ]
+  },
+  {
+   "tag": "UN CASO REAL",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "El caso FTX.",
+       "gold"
+      ]
+     ],
+     "size": 96
+    },
+    {
+     "tipo": "texto",
+     "t": "El 11 de noviembre de 2022, el exchange FTX se declaró en quiebra, después de una ola de pedidos de retiro de sus clientes.",
+     "size": 40,
+     "wrap": 40
+    },
+    {
+     "tipo": "texto",
+     "t": "Desde entonces, la custodia es una de las preguntas más importantes en cripto.",
+     "color": "champ",
+     "size": 40,
+     "wrap": 40
+    }
+   ],
+   "fuente": "Fuente: Al Jazeera, 11/11/2022."
+  },
+  {
+   "tag": "EN EQTECH",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "No hay opción",
+       "iv"
+      ],
+      [
+       "perfecta.",
+       "gold"
+      ]
+     ],
+     "size": 92
+    },
+    {
+     "tipo": "texto",
+     "t": "Hay que entender qué riesgo elegís. ¿Qué otro concepto querés que expliquemos?",
+     "color": "champ"
+    }
+   ]
+  }
+ ]
+}

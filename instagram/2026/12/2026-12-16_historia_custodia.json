@@ -1,0 +1,77 @@
+{
+ "seg_por_placa": 6.5,
+ "musica": "tools/eqtech_assets/musica/spoot-soft-corporate-12038.mp3",
+ "placas": [
+  {
+   "tag": "CRIPTO EN SIMPLE",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "¿Dónde están",
+       "iv"
+      ],
+      [
+       "tus cripto?",
+       "gold"
+      ]
+     ],
+     "size": 104,
+     "paso": 0
+    },
+    {
+     "tipo": "texto",
+     "t": "Quien tiene la clave, tiene la cripto.",
+     "color": "champ",
+     "paso": 1
+    }
+   ]
+  },
+  {
+   "tag": "DOS OPCIONES",
+   "bloques": [
+    {
+     "tipo": "tarjeta",
+     "n": "1",
+     "t": "Exchange",
+     "d": "Práctico, pero la clave la guarda la empresa.",
+     "paso": 0
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "2",
+     "t": "Billetera propia",
+     "d": "Control total, y toda la responsabilidad.",
+     "paso": 1
+    }
+   ]
+  },
+  {
+   "tag": "EN EQTECH",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Entendé qué",
+       "iv"
+      ],
+      [
+       "riesgo elegís.",
+       "gold"
+      ]
+     ],
+     "size": 92,
+     "paso": 0
+    },
+    {
+     "tipo": "texto",
+     "t": "Mirá el carrusel completo en el perfil.",
+     "color": "champ",
+     "paso": 1
+    }
+   ]
+  }
+ ]
+}

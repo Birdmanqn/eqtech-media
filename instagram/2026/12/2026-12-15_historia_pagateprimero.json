@@ -1,0 +1,84 @@
+{
+ "seg_por_placa": 6.5,
+ "musica": "tools/eqtech_assets/musica/yourtunes-feel-the-touch-185374.mp3",
+ "placas": [
+  {
+   "tag": "TU PLATA",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "¿Ahorrás",
+       "iv"
+      ],
+      [
+       "lo que sobra?",
+       "gold"
+      ]
+     ],
+     "size": 104,
+     "paso": 0
+    },
+    {
+     "tipo": "texto",
+     "t": "Casi nunca sobra. Probá al revés.",
+     "color": "champ",
+     "paso": 1
+    }
+   ]
+  },
+  {
+   "tag": "PAGATE PRIMERO",
+   "bloques": [
+    {
+     "tipo": "tarjeta",
+     "n": "1",
+     "t": "Cobrás",
+     "d": "Separás tu ahorro ese mismo día.",
+     "paso": 0
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "2",
+     "t": "Después gastás",
+     "d": "Con lo que queda.",
+     "paso": 1
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "3",
+     "t": "Sin decidir todos los días",
+     "d": "El ahorro ya está hecho.",
+     "paso": 2
+    }
+   ]
+  },
+  {
+   "tag": "EN EQTECH",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Primero vos,",
+       "iv"
+      ],
+      [
+       "después el resto.",
+       "gold"
+      ]
+     ],
+     "size": 88,
+     "paso": 0
+    },
+    {
+     "tipo": "texto",
+     "t": "Mirá el carrusel completo en el perfil.",
+     "color": "champ",
+     "paso": 1
+    }
+   ]
+  }
+ ]
+}

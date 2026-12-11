@@ -1,0 +1,172 @@
+{
+ "slides": [
+  {
+   "tag": "TU PLATA",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "¿Ahorrás",
+       "iv"
+      ],
+      [
+       "lo que sobra",
+       "iv"
+      ],
+      [
+       "a fin de mes?",
+       "gold"
+      ]
+     ],
+     "size": 96
+    },
+    {
+     "tipo": "texto",
+     "t": "Si casi nunca sobra nada, el problema puede no ser cuánto ganás, sino el orden.",
+     "color": "champ"
+    }
+   ]
+  },
+  {
+   "tag": "EL ORDEN DE SIEMPRE",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Cobrás, gastás",
+       "iv"
+      ],
+      [
+       "y ahorrás",
+       "iv"
+      ],
+      [
+       "lo que queda.",
+       "gold"
+      ]
+     ],
+     "size": 86
+    },
+    {
+     "tipo": "texto",
+     "t": "Es lo más común. Pero los gastos siempre encuentran la forma de ocupar todo el espacio disponible.",
+     "size": 40,
+     "wrap": 40
+    },
+    {
+     "tipo": "texto",
+     "t": "Y el ahorro termina siendo cero.",
+     "color": "champ",
+     "size": 40,
+     "wrap": 40
+    }
+   ]
+  },
+  {
+   "tag": "LA IDEA",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Pagate",
+       "iv"
+      ],
+      [
+       "primero.",
+       "gold"
+      ]
+     ],
+     "size": 100
+    },
+    {
+     "tipo": "texto",
+     "t": "Cuando cobrás, lo primero que separás es tu ahorro. Recién después vienen los gastos.",
+     "size": 40,
+     "wrap": 40
+    },
+    {
+     "tipo": "texto",
+     "t": "Tratalo como una cuenta más que tenés que pagar: la tuya.",
+     "color": "champ",
+     "size": 40,
+     "wrap": 40
+    }
+   ]
+  },
+  {
+   "tag": "CÓMO EMPEZAR",
+   "bloques": [
+    {
+     "tipo": "tarjeta",
+     "n": "1",
+     "t": "Elegí un porcentaje",
+     "d": "Aunque sea chico. Lo importante es que sea siempre."
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "2",
+     "t": "Separalo el día que cobrás",
+     "d": "Antes de pagar cualquier otra cosa."
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "3",
+     "t": "Ponelo lejos de la mano",
+     "d": "Una cuenta aparte, que no uses todos los días."
+    }
+   ]
+  },
+  {
+   "tag": "LO EMOCIONAL",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "No es fuerza",
+       "iv"
+      ],
+      [
+       "de voluntad.",
+       "gold"
+      ]
+     ],
+     "size": 92
+    },
+    {
+     "tipo": "texto",
+     "t": "Es diseño. Si el ahorro depende de resistir tentaciones todo el mes, cuesta. Si ya está separado, deja de ser una decisión diaria.",
+     "size": 40,
+     "wrap": 40
+    }
+   ]
+  },
+  {
+   "tag": "EN EQTECH",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Primero vos,",
+       "iv"
+      ],
+      [
+       "después el resto.",
+       "gold"
+      ]
+     ],
+     "size": 88
+    },
+    {
+     "tipo": "texto",
+     "t": "¿Ya lo hacés o te cuesta? Contanos por mensaje directo.",
+     "color": "champ"
+    }
+   ]
+  }
+ ]
+}

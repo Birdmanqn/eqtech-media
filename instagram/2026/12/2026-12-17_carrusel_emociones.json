@@ -1,0 +1,154 @@
+{
+ "slides": [
+  {
+   "tag": "PLATA Y EMOCIONES",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Cuando el precio",
+       "iv"
+      ],
+      [
+       "cae, ¿qué",
+       "iv"
+      ],
+      [
+       "sentís?",
+       "gold"
+      ]
+     ],
+     "size": 90
+    },
+    {
+     "tipo": "texto",
+     "t": "Miedo, bronca, ganas de no mirar más. Es normal. Hablemos de eso.",
+     "color": "champ"
+    }
+   ]
+  },
+  {
+   "tag": "EL CONTEXTO",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Un año",
+       "iv"
+      ],
+      [
+       "difícil.",
+       "gold"
+      ]
+     ],
+     "size": 100
+    },
+    {
+     "tipo": "texto",
+     "t": "Bitcoin está más de 60% abajo de su máximo de octubre de 2025. Para mucha gente, eso se siente en el estómago.",
+     "size": 40,
+     "wrap": 40
+    },
+    {
+     "tipo": "texto",
+     "t": "Y en esos momentos se toman las peores decisiones.",
+     "color": "champ",
+     "size": 40,
+     "wrap": 40
+    }
+   ],
+   "fuente": "Fuente: CoinDesk, 10/12/2026."
+  },
+  {
+   "tag": "DOS TRAMPAS",
+   "bloques": [
+    {
+     "tipo": "tarjeta",
+     "n": "1",
+     "t": "El miedo",
+     "d": "Querer salir de todo para dejar de sentir la angustia, sin pensar si cambió algo de fondo."
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "2",
+     "t": "El FOMO",
+     "d": "El miedo a quedarse afuera. Entrar porque todos hablan de algo que sube."
+    }
+   ]
+  },
+  {
+   "tag": "LO QUE AYUDA",
+   "bloques": [
+    {
+     "tipo": "tarjeta",
+     "n": "1",
+     "t": "Decidir antes",
+     "d": "Pensar con calma qué harías si pasa algo, antes de que pase."
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "2",
+     "t": "Mirar menos",
+     "d": "Revisar el precio diez veces por día no cambia nada, salvo tu ánimo."
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "3",
+     "t": "Conocer tu horizonte",
+     "d": "Saber para cuándo necesitás esa plata."
+    }
+   ]
+  },
+  {
+   "tag": "LA IDEA",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Las emociones",
+       "iv"
+      ],
+      [
+       "no se apagan.",
+       "gold"
+      ]
+     ],
+     "size": 92
+    },
+    {
+     "tipo": "texto",
+     "t": "Pero se pueden conocer. Saber cómo reaccionás con tu plata es tan importante como saber en qué la ponés.",
+     "size": 40,
+     "wrap": 40
+    }
+   ]
+  },
+  {
+   "tag": "EN EQTECH",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Primero entender,",
+       "iv"
+      ],
+      [
+       "después decidir.",
+       "gold"
+      ]
+     ],
+     "size": 86
+    },
+    {
+     "tipo": "texto",
+     "t": "¿Cómo te llevás vos con las caídas? Contanos por mensaje directo.",
+     "color": "champ"
+    }
+   ]
+  }
+ ]
+}

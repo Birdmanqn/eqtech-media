@@ -1,0 +1,96 @@
+{
+ "seg_por_placa": 6.5,
+ "musica": "tools/eqtech_assets/musica/yourtunes-the-corporate-motivation-187027.mp3",
+ "placas": [
+  {
+   "tag": "LA SEMANA QUE VIENE",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Semana de",
+       "iv"
+      ],
+      [
+       "bancos",
+       "iv"
+      ],
+      [
+       "centrales.",
+       "gold"
+      ]
+     ],
+     "size": 104,
+     "paso": 0
+    },
+    {
+     "tipo": "texto",
+     "t": "Del 14 al 18 de diciembre.",
+     "color": "champ",
+     "paso": 1
+    }
+   ]
+  },
+  {
+   "tag": "AGENDA",
+   "bloques": [
+    {
+     "tipo": "tarjeta",
+     "n": "Ma",
+     "t": "PPI de EE.UU.",
+     "d": "Precios al productor, 10:30 (ART).",
+     "paso": 0
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "Mi",
+     "t": "Ventas minoristas EE.UU.",
+     "d": "Consumo de noviembre.",
+     "paso": 1
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "Ju",
+     "t": "BCE y Banco de Inglaterra",
+     "d": "Deciden sus tasas.",
+     "paso": 2
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "Vi",
+     "t": "Banco de Japón",
+     "d": "Decisión de tasas.",
+     "paso": 2
+    }
+   ],
+   "fuente": "Fuentes: BLS; Banco de Inglaterra; FXStreet."
+  },
+  {
+   "tag": "EN EQTECH",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "El viernes,",
+       "iv"
+      ],
+      [
+       "el resumen.",
+       "gold"
+      ]
+     ],
+     "size": 96,
+     "paso": 0
+    },
+    {
+     "tipo": "texto",
+     "t": "Mirá el carrusel completo en el perfil.",
+     "color": "champ",
+     "paso": 1
+    }
+   ]
+  }
+ ]
+}

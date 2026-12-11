@@ -1,0 +1,157 @@
+{
+ "slides": [
+  {
+   "tag": "LA SEMANA QUE VIENE",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Lo que mira",
+       "iv"
+      ],
+      [
+       "el mercado",
+       "iv"
+      ],
+      [
+       "esta semana.",
+       "gold"
+      ]
+     ],
+     "size": 96
+    },
+    {
+     "tipo": "texto",
+     "t": "Del 14 al 18 de diciembre. Agenda, sin pronósticos.",
+     "color": "champ"
+    }
+   ]
+  },
+  {
+   "tag": "EL CONTEXTO",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Después de",
+       "iv"
+      ],
+      [
+       "la suba de la Fed.",
+       "gold"
+      ]
+     ],
+     "size": 88
+    },
+    {
+     "tipo": "texto",
+     "t": "El 9/12 la Fed subió la tasa al rango 4%–4,25%. Esta semana deciden otros tres bancos centrales grandes.",
+     "size": 40,
+     "wrap": 40
+    },
+    {
+     "tipo": "texto",
+     "t": "Y en EE.UU. salen más datos de precios y de consumo.",
+     "color": "champ",
+     "size": 40,
+     "wrap": 40
+    }
+   ],
+   "fuente": "Fuente: Reserva Federal vía CoinDesk, 10/12/2026."
+  },
+  {
+   "tag": "MARTES Y MIÉRCOLES",
+   "bloques": [
+    {
+     "tipo": "tarjeta",
+     "n": "15",
+     "t": "Precios al productor (PPI)",
+     "d": "Lo que pagan las empresas en EE.UU. Sale a las 10:30 (ART)."
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "16",
+     "t": "Ventas minoristas",
+     "d": "Cuánto gastaron los consumidores de EE.UU. en noviembre."
+    }
+   ],
+   "fuente": "Fuentes: BLS; FXStreet, 11/12/2026."
+  },
+  {
+   "tag": "JUEVES Y VIERNES",
+   "bloques": [
+    {
+     "tipo": "tarjeta",
+     "n": "17",
+     "t": "BCE y Banco de Inglaterra",
+     "d": "Deciden sus tasas el mismo día."
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "18",
+     "t": "Banco de Japón",
+     "d": "Cierra la semana con su decisión de tasas."
+    }
+   ],
+   "fuente": "Fuentes: Banco de Inglaterra; Morningstar; FXStreet."
+  },
+  {
+   "tag": "POR QUÉ IMPORTA",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Tasas y precios",
+       "iv"
+      ],
+      [
+       "mueven todo.",
+       "gold"
+      ]
+     ],
+     "size": 90
+    },
+    {
+     "tipo": "texto",
+     "t": "Cuando las tasas cambian, cambia cuánto cuesta el dinero. Eso afecta a las acciones, a los bonos y también a cripto.",
+     "size": 40,
+     "wrap": 40
+    },
+    {
+     "tipo": "texto",
+     "t": "Por eso conviene saber qué día sale cada dato.",
+     "color": "champ",
+     "size": 40,
+     "wrap": 40
+    }
+   ]
+  },
+  {
+   "tag": "EN EQTECH",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Informarse",
+       "iv"
+      ],
+      [
+       "no es adivinar.",
+       "gold"
+      ]
+     ],
+     "size": 92
+    },
+    {
+     "tipo": "texto",
+     "t": "El viernes te contamos en el resumen qué pasó con cada uno.",
+     "color": "champ"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "seg_por_placa": 6.5,
+ "musica": "tools/eqtech_assets/musica/yourtunes-digital-corporate-technology-135523.mp3",
+ "placas": [
+  {
+   "tag": "PLATA Y EMOCIONES",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Cuando el precio",
+       "iv"
+      ],
+      [
+       "cae, ¿qué",
+       "iv"
+      ],
+      [
+       "sentís?",
+       "gold"
+      ]
+     ],
+     "size": 90,
+     "paso": 0
+    },
+    {
+     "tipo": "texto",
+     "t": "Miedo, bronca, ganas de no mirar más.",
+     "color": "champ",
+     "paso": 1
+    }
+   ]
+  },
+  {
+   "tag": "LO QUE AYUDA",
+   "bloques": [
+    {
+     "tipo": "tarjeta",
+     "n": "1",
+     "t": "Decidir antes",
+     "d": "Con calma, no en el momento.",
+     "paso": 0
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "2",
+     "t": "Mirar menos",
+     "d": "El precio no cambia porque lo mires.",
+     "paso": 1
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "3",
+     "t": "Conocer tu horizonte",
+     "d": "¿Para cuándo necesitás esa plata?",
+     "paso": 2
+    }
+   ]
+  },
+  {
+   "tag": "EN EQTECH",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Primero entender,",
+       "iv"
+      ],
+      [
+       "después decidir.",
+       "gold"
+      ]
+     ],
+     "size": 86,
+     "paso": 0
+    },
+    {
+     "tipo": "texto",
+     "t": "Mirá el carrusel completo en el perfil.",
+     "color": "champ",
+     "paso": 1
+    }
+   ]
+  }
+ ]
+}
