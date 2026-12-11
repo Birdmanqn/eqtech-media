@@ -1,0 +1,13 @@
+{
+  "etiqueta": "Noticia · Herramientas",
+  "gancho": "Google suma [[compañeros de IA]] a Gmail y Drive",
+  "puntos_etiqueta": "Qué trae",
+  "puntos": [
+    {"t": "Le pedís el objetivo", "s": "El agente hace los pasos en Workspace"},
+    {"t": "Minis por equipo", "s": "Con correo y cuenta propios"},
+    {"t": "Con frenos", "s": "Pide permiso antes de mandar mails"}
+  ],
+  "remate": "Más ayuda, [[con controles.]]",
+  "fuente": "Google Workspace, blog oficial, 09/12/2026",
+  "cierre": "Te ayudamos a ordenar permisos [[antes de activarlo]]."
+}
