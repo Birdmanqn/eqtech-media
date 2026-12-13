@@ -1,0 +1,13 @@
+{
+  "etiqueta": "La semana en IA",
+  "gancho": "4 noticias de IA que [[le importan a tu empresa]]",
+  "puntos_etiqueta": "Lo que pasó",
+  "puntos": [
+    {"t": "IA 84% más barata", "s": "Precio promedio en 2026, según Stripe"},
+    {"t": "Asistentes nuevos", "s": "Canva Cora y Google Analytics"},
+    {"t": "Agentes que se hablan", "s": "Nvidia, Microsoft, OpenAI y Notion"}
+  ],
+  "remate": "Más barata y [[menos atada]].",
+  "fuente": "Stripe, Reuters y TechCrunch, 07 al 08/12/2026",
+  "cierre": "Te ayudamos a elegir la IA [[que te conviene]]."
+}
