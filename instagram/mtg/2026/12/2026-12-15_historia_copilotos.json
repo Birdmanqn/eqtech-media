@@ -1,0 +1,13 @@
+{
+  "etiqueta": "Pros y contras · Oficina",
+  "gancho": "¿Un [[copiloto de IA]] para todo tu equipo?",
+  "puntos_etiqueta": "Cómo arrancar bien",
+  "puntos": [
+    {"t": "Ordená los permisos", "s": "Ve todo lo que cada usuario puede abrir"},
+    {"t": "Probá con pocos", "s": "De 3 a 5 personas en tareas concretas"},
+    {"t": "Medí un mes", "s": "Cuánto ahorran antes de sumar licencias"}
+  ],
+  "remate": "35% de las empresas [[sigue en prueba]].",
+  "fuente": "Gartner, 08/12/2026",
+  "cierre": "Te ayudamos a sumar el copiloto [[chico y medido]]."
+}
