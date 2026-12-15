@@ -1,0 +1,18 @@
+{
+  "slides": [
+    {"tipo": "portada", "tag": "Pros y contras · Oficina",
+     "titulo": "Un [[copiloto de IA]] para todo el equipo: ¿conviene?",
+     "sub": "Copilot, Gemini o ChatGPT metidos en el correo y los documentos. Ahorran tiempo, pero muchas empresas no pasan de la prueba.",
+     "swipe": "Deslizá para ver pros y contras →"},
+    {"tag": "Qué es", "titulo": "Una IA [[dentro de tus programas]]",
+     "textos": ["Escribe borradores, resume correos y reuniones, arma planillas y busca en tus archivos. El problema no suele ser la herramienta: es **pasar de la prueba al uso real**."],
+     "stats": [{"n": "35%", "l": "de las organizaciones usa la IA solo en pocas áreas: sigue en etapa de prueba"}, {"n": "31%", "l": "dice que su mayor traba es no poder mostrar un beneficio medible"}],
+     "fuente": "Gartner, encuesta a 298 líderes de tecnología, 08/12/2026"},
+    {"tag": "Pros y contras", "titulo": "Lo [[bueno]] y lo que hay que cuidar",
+     "proscontras": {"pros": ["Menos tiempo en correos, resúmenes y borradores", "Funciona en las herramientas que ya usan", "Encuentra información dispersa en segundos"],
+                     "contras": ["Ve todo lo que el usuario puede abrir", "Se equivoca: hay que revisar lo que entrega", "Licencia por persona: sin uso, es gasto"]},
+     "nota": "Si las carpetas tienen permisos de más, el copiloto puede mostrarle a alguien un archivo que no debería ver."},
+    {"tag": "Qué hacer", "titulo": "Arrancá [[chico y medido]]",
+     "lista": ["Ordená los permisos de carpetas y correos antes de activarlo", "Probalo con 3 a 5 personas en tareas concretas", "Medí durante un mes cuánto tiempo ahorran", "Recién ahí sumá licencias para el resto"]}
+  ]
+}
