@@ -1,0 +1,13 @@
+{
+  "etiqueta": "Noticia · Empresas",
+  "gancho": "¿Tu empresa está [[quedando atrás]] con la IA?",
+  "puntos_etiqueta": "Qué muestra el informe",
+  "puntos": [
+    {"t": "8,1 veces más", "s": "Usan la IA las empresas de punta"},
+    {"t": "Agentes: 76%", "s": "Del uso ya es delegar tareas completas"},
+    {"t": "75% menos tiempo", "s": "En revisión legal de contratos (BNY)"}
+  ],
+  "remate": "En mayo eran [[4,9 veces]].",
+  "fuente": "OpenAI, 15/12/2026",
+  "cierre": "Te ayudamos a elegir [[la primera tarea]]."
+}
