@@ -1,0 +1,22 @@
+{
+  "etiqueta": "IA en tu empresa · Hotelería",
+  "gancho": "¿Tus huéspedes [[esperan demasiado]] una respuesta?",
+  "puntos_etiqueta": "Qué muestran los datos",
+  "puntos": [
+    {
+      "t": "9 segundos",
+      "s": "Tarda la IA en una respuesta típica"
+    },
+    {
+      "t": "1 de cada 4",
+      "s": "Respuestas del personal: 15 min o más"
+    },
+    {
+      "t": "89% de viajeros",
+      "s": "Quiere la IA junto a personas, no al frente"
+    }
+  ],
+  "remate": "La IA contesta lo simple. [[Tu equipo, el resto.]]",
+  "fuente": "Canary vía IT Brief, 07/12/2026 · Mews, 09/10/2026",
+  "cierre": "Te ayudamos a armarlo [[sin tocar tus reservas]]."
+}
