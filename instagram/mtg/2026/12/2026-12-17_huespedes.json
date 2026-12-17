@@ -1,0 +1,46 @@
+{
+  "slides": [
+    {
+      "tipo": "portada",
+      "tag": "Hotelería · IA en tu empresa",
+      "titulo": "Huéspedes respondidos [[en segundos]]",
+      "sub": "Cómo usar IA para contestar las consultas de tus huéspedes a toda hora, sin sacar a tu equipo del medio.",
+      "swipe": "Deslizá para ver el paso a paso →"
+    },
+    {
+      "tag": "Qué es",
+      "titulo": "Un asistente que [[conoce la reserva]]",
+      "textos": [
+        "Responde por WhatsApp, chat o teléfono: horarios, estacionamiento, late check-out, traslados. Lo que necesita a una persona **pasa al equipo con todo el contexto**.",
+        "Un análisis de más de 10 millones de conversaciones en hoteles mostró esta diferencia:"
+      ],
+      "stats": [
+        {"n": "9 seg", "l": "tarda la IA en una respuesta típica"},
+        {"n": "1 de 4", "l": "respuestas del personal tardó 15 min o más"}
+      ],
+      "fuente": "Canary Technologies (vende esta herramienta), vía IT Brief, 07/12/2026"
+    },
+    {
+      "tag": "Paso a paso",
+      "titulo": "Cómo lo [[encaramos en MTG]]",
+      "lista": [
+        "Juntamos las 20 preguntas que más se repiten",
+        "La IA responde solo esas; el resto pasa a recepción",
+        "Probamos en un canal, sin tocar el sistema de reservas",
+        "Medimos tiempo de respuesta y reseñas antes y después"
+      ],
+      "nota": "El 89% de los viajeros quiere la IA ayudando detrás o junto a personas, no al frente del hotel.",
+      "fuente": "Encuesta Mews a 3.250 viajeros, vía Breaking Travel News, 09/10/2026"
+    },
+    {
+      "tag": "Qué hacer",
+      "titulo": "Para [[arrancar]] esta semana",
+      "lista": [
+        "Anotá qué preguntan los huéspedes y a qué hora",
+        "Medí cuánto tardan hoy en contestar",
+        "Escribí las respuestas oficiales en un solo documento",
+        "Definí cuándo la IA tiene que pasarle la consulta a una persona"
+      ]
+    }
+  ]
+}
