@@ -1,0 +1,13 @@
+{
+  "etiqueta": "Resumen de seguridad · La semana",
+  "gancho": "Servidores atacados [[a horas del parche]]",
+  "puntos_etiqueta": "Lo que pasó esta semana",
+  "puntos": [
+    {"t": "Servidores Windows", "s": "Más de 3.722 atacados por una falla en IIS"},
+    {"t": "Firewalls Cisco", "s": "Falla 10 de 10 en VPN, ya se usa en ataques"},
+    {"t": "Aseguradoras frenadas", "s": "Allstate, con cortes en todo EE.UU."}
+  ],
+  "remate": "Parche demorado, [[puerta abierta.]]",
+  "fuente": "SecurityWeek, 16/12/2026 y 17/12/2026",
+  "cierre": "Revisamos que tus servidores y firewalls [[estén al día]]."
+}
