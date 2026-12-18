@@ -1,0 +1,89 @@
+{
+ "seg_por_placa": 6.5,
+ "musica": "tools/eqtech_assets/musica/yourtunes-digital-corporate-technology-135523.mp3",
+ "placas": [
+  {
+   "tag": "RESUMEN DE LA SEMANA",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Semana de",
+       "iv"
+      ],
+      [
+       "bancos",
+       "iv"
+      ],
+      [
+       "centrales.",
+       "gold"
+      ]
+     ],
+     "size": 104,
+     "paso": 0
+    },
+    {
+     "tipo": "texto",
+     "t": "Qué decidió cada uno.",
+     "color": "champ",
+     "paso": 1
+    }
+   ]
+  },
+  {
+   "tag": "LAS DECISIONES",
+   "bloques": [
+    {
+     "tipo": "tarjeta",
+     "n": "Ju",
+     "t": "BCE: subió a 2,75%",
+     "d": "Tasa de depósito, +0,25 pp.",
+     "paso": 0
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "Ju",
+     "t": "Inglaterra: mantuvo 4%",
+     "d": "Votación 5 a 4.",
+     "paso": 1
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "Vi",
+     "t": "Japón: subió a 1,5%",
+     "d": "Máximo en unos 31 años.",
+     "paso": 2
+    }
+   ],
+   "fuente": "Fuentes: BCE; MoneyWeek; StockAnalysis."
+  },
+  {
+   "tag": "EN EQTECH",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Informarse",
+       "iv"
+      ],
+      [
+       "no es adivinar.",
+       "gold"
+      ]
+     ],
+     "size": 96,
+     "paso": 0
+    },
+    {
+     "tipo": "texto",
+     "t": "Mirá el carrusel completo en el perfil.",
+     "color": "champ",
+     "paso": 1
+    }
+   ]
+  }
+ ]
+}

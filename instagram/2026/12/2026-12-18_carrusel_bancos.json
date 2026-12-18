@@ -1,0 +1,139 @@
+{
+ "slides": [
+  {
+   "tag": "RESUMEN DE LA SEMANA",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Qué pasó con",
+       "iv"
+      ],
+      [
+       "los bancos",
+       "iv"
+      ],
+      [
+       "centrales.",
+       "gold"
+      ]
+     ],
+     "size": 96
+    },
+    {
+     "tipo": "texto",
+     "t": "Del 14 al 18 de diciembre. Lo que te prometimos el lunes.",
+     "color": "champ"
+    }
+   ]
+  },
+  {
+   "tag": "EE.UU.: LOS DATOS",
+   "bloques": [
+    {
+     "tipo": "tarjeta",
+     "n": "15",
+     "t": "Precios al productor: −0,1%",
+     "d": "Bajó por la energía (−6,8%). Sin energía ni alimentos subió 0,4%."
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "16",
+     "t": "Ventas minoristas: sin cambios",
+     "d": "Pesó la nafta más barata. El resto del consumo subió 0,7%."
+    }
+   ],
+   "fuente": "Fuentes: BLS; Census Bureau vía AOL/Reuters, 16/12/2026."
+  },
+  {
+   "tag": "JUEVES 17",
+   "bloques": [
+    {
+     "tipo": "tarjeta",
+     "n": "1",
+     "t": "BCE: subió 0,25 pp",
+     "d": "La tasa de depósito pasa a 2,75%. Rige desde el 23/12."
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "2",
+     "t": "Inglaterra: mantuvo en 4%",
+     "d": "Votación 5 a 4: cuatro miembros querían subirla."
+    }
+   ],
+   "fuente": "Fuentes: BCE, 17/12/2026; MoneyWeek, 17/12/2026."
+  },
+  {
+   "tag": "VIERNES 18",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Japón subió",
+       "iv"
+      ],
+      [
+       "al 1,5%.",
+       "gold"
+      ]
+     ],
+     "size": 96
+    },
+    {
+     "tipo": "texto",
+     "t": "El Banco de Japón llevó su tasa de 1,25% a 1,5%, la más alta en unos 31 años. Votación 7 a 2.",
+     "size": 40,
+     "wrap": 40
+    }
+   ],
+   "fuente": "Fuente: StockAnalysis / Banco de Japón, 18/12/2026."
+  },
+  {
+   "tag": "LOS MERCADOS",
+   "bloques": [
+    {
+     "tipo": "texto",
+     "t": "El Nasdaq cayó el lunes y rebotó fuerte el miércoles y el jueves, empujado por los chips.",
+     "size": 40,
+     "wrap": 40
+    },
+    {
+     "tipo": "texto",
+     "t": "Bitcoin cotiza en USD 44.054 (−5,4% en 7 días) y Ethereum en USD 1.425 (−1,2%).",
+     "color": "champ",
+     "size": 40,
+     "wrap": 40
+    }
+   ],
+   "fuente": "Fuentes: The Motley Fool, 17/12; CoinMarketCap, 18/12/2026, 11:00 (ART)."
+  },
+  {
+   "tag": "EN RESUMEN",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Tres de cuatro",
+       "iv"
+      ],
+      [
+       "subieron tasas.",
+       "gold"
+      ]
+     ],
+     "size": 92
+    },
+    {
+     "tipo": "texto",
+     "t": "Fed, BCE y Banco de Japón subieron; Inglaterra mantuvo por un voto. El costo del dinero sigue en el centro de la escena.",
+     "color": "champ",
+     "size": 40,
+     "wrap": 40
+    }
+   ]
+  }
+ ]
+}
