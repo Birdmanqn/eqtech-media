@@ -1,0 +1,17 @@
+¿Qué redes ya se preparan para la era cuántica? 🔐
+
+Un informe de Grayscale Research del 9 de diciembre repasa en qué está cada blockchain:
+
+🔹 Ya tienen la opción: NEAR, Algorand y Bittensor permiten pasar a cuentas resistentes a la computación cuántica, de forma voluntaria. Sui y Stellar también figuran en el gráfico de Grayscale (en Stellar, ninguna wallet comercial lo integra todavía).
+🔹 En pruebas: Ethereum, TRON, XRP Ledger y Solana, con metas entre 2027 y 2028.
+🔹 Bitcoin: a principios de diciembre sus desarrolladores lo pusieron como prioridad. Las propuestas completas se esperan para fines de enero de 2027, y el gran debate es qué hacer con las monedas que no se muevan.
+
+Dos matices importantes:
+• Que una red ofrezca la opción no quiere decir que cada wallet ya esté protegida.
+• El riesgo no es inmediato: solo entre 5% y 15% de los expertos encuestados espera una computadora cuántica capaz antes de 2030.
+
+Fuentes: Grayscale Research, 9/12/2026; CriptoNoticias, 15/12/2026.
+
+#Bitcoin #Cripto #ComputacionCuantica #Seguridad #EQTech
+
+⚠️ Contenido informativo. No constituye recomendación de inversión.

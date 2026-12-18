@@ -1,0 +1,25 @@
+{"slides":[
+{"tag":"COMPUTACIÓN CUÁNTICA","bloques":[
+ {"tipo":"titulo","lineas":[["¿Qué redes ya","iv"],["se preparan para","iv"],["la era cuántica?","gold"]],"size":88},
+ {"tipo":"texto","t":"Lo que muestra un informe de Grayscale Research del 9 de diciembre.","color":"champ"}],
+ "fuente":"Fuente: Grayscale Research, 9/12/2026."},
+{"tag":"YA TIENEN LA OPCIÓN","bloques":[
+ {"tipo":"tarjeta","n":"1","t":"NEAR, Algorand y Bittensor","d":"Los usuarios ya pueden pasar a cuentas resistentes, de forma voluntaria."},
+ {"tipo":"tarjeta","n":"2","t":"Sui y Stellar","d":"Figuran con la opción en el gráfico de Grayscale; en Stellar todavía ninguna wallet comercial la integra."}],
+ "fuente":"Fuentes: Grayscale Research; CriptoNoticias, 15/12/2026."},
+{"tag":"EN PRUEBAS","bloques":[
+ {"tipo":"titulo","lineas":[["Objetivo:","iv"],["2027.","gold"]],"size":96},
+ {"tipo":"texto","t":"Ethereum, TRON, XRP Ledger y Solana están probando cambios. Las metas de Grayscale van de 2027 a 2028 según la red.","size":40,"wrap":40}],
+ "fuente":"Fuentes: Grayscale Research; CriptoNoticias, 15/12/2026."},
+{"tag":"¿Y BITCOIN?","bloques":[
+ {"tipo":"texto","t":"A principios de diciembre, sus desarrolladores pusieron la seguridad cuántica como prioridad y presentaron un diseño de dirección nueva.","size":40,"wrap":40},
+ {"tipo":"texto","t":"Las propuestas completas se esperan para fines de enero de 2027. Lo más difícil: ponerse de acuerdo sobre qué hacer con las monedas que no se muevan.","color":"champ","size":40,"wrap":40}],
+ "fuente":"Fuente: Grayscale Research, 9/12/2026."},
+{"tag":"LOS MATICES","bloques":[
+ {"tipo":"tarjeta","n":"1","t":"Opción no es protección","d":"Que una red lo permita no quiere decir que cada wallet ya esté cubierta."},
+ {"tipo":"tarjeta","n":"2","t":"El riesgo no es inmediato","d":"Solo 5% a 15% de los expertos espera una computadora cuántica capaz antes de 2030."}],
+ "fuente":"Fuente: Grayscale Research, 9/12/2026."},
+{"tag":"EN EQTECH","bloques":[
+ {"tipo":"titulo","lineas":[["Preparación,","iv"],["no pánico.","gold"]],"size":96},
+ {"tipo":"texto","t":"Seguimos de cerca cómo avanza cada red y te lo contamos acá.","color":"champ"}]}
+]}

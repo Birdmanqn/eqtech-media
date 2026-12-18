@@ -1,0 +1,8 @@
+{"seg_por_placa":6.5,"musica":"tools/eqtech_assets/musica/yourtunes-digital-corporate-technology-135523.mp3","placas":[
+{"tag":"COMPUTACIÓN CUÁNTICA","bloques":[{"tipo":"titulo","lineas":[["¿Quién ya","iv"],["se prepara?","gold"]],"size":104,"paso":0},{"tipo":"texto","t":"Según Grayscale Research.","color":"champ","paso":1}]},
+{"tag":"EL ESTADO","bloques":[
+ {"tipo":"tarjeta","n":"1","t":"Ya con opción","d":"NEAR, Algorand, Bittensor.","paso":0},
+ {"tipo":"tarjeta","n":"2","t":"En pruebas","d":"Ethereum, TRON, XRP, Solana.","paso":1},
+ {"tipo":"tarjeta","n":"3","t":"Bitcoin","d":"Propuestas en enero de 2027.","paso":2}],
+ "fuente":"Fuente: Grayscale Research, 9/12/2026."},
+{"tag":"EN EQTECH","bloques":[{"tipo":"titulo","lineas":[["Preparación,","iv"],["no pánico.","gold"]],"size":96,"paso":0},{"tipo":"texto","t":"Mirá el carrusel completo en el perfil.","color":"champ","paso":1}]}]}
