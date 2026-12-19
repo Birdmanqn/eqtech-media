@@ -1,0 +1,45 @@
+{
+  "cta": "¿Querés saber cómo aplica en tu empresa?",
+  "cta_sub": "Escribinos por mensaje directo · MTG Soluciones IA",
+  "slides": [
+    {
+      "tipo": "portada",
+      "tag": "¿Mito o verdad?",
+      "titulo": "“Si lo dice la IA, [[es verdad]]”",
+      "sub": "Responde rápido, bien escrito y con seguridad. Pero sonar seguro no es lo mismo que tener razón.",
+      "swipe": "Deslizá para ver la respuesta →"
+    },
+    {
+      "tag": "La respuesta",
+      "titulo": "[[Mito.]] La IA también se equivoca",
+      "textos": [
+        "Un modelo de IA arma la respuesta que **suena más probable**, no la que chequeó. Cuando no sabe algo, a veces lo completa igual, con el mismo tono convencido.",
+        "Por eso puede inventar un dato, una fecha o una fuente que no existe."
+      ],
+      "nota": "No miente a propósito: no tiene forma de saber cuándo se equivoca."
+    },
+    {
+      "tag": "El dato",
+      "titulo": "Casi [[1 de cada 2]] respuestas con fallas",
+      "textos": [
+        "22 medios públicos de 18 países revisaron más de 3.000 respuestas de ChatGPT, Copilot, Gemini y Perplexity sobre noticias:"
+      ],
+      "stats": [
+        {"n": "45%", "l": "tenía al menos un problema importante"},
+        {"n": "31%", "l": "citaba mal o sin fuente"},
+        {"n": "20%", "l": "tenía errores de datos graves"}
+      ],
+      "fuente": "Unión Europea de Radiodifusión (UER) y BBC, 22/10/2025"
+    },
+    {
+      "tag": "Qué hacer",
+      "titulo": "Usala, pero [[revisá]]",
+      "lista": [
+        "Pedile siempre la fuente y abrila",
+        "Chequeá números, fechas y nombres antes de usarlos",
+        "Lo importante (plata, contratos, clientes) lo decide una persona",
+        "Dale tus propios documentos para que responda sobre datos reales"
+      ]
+    }
+  ]
+}
