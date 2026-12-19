@@ -1,0 +1,13 @@
+{
+  "etiqueta": "¿Mito o verdad? · IA",
+  "gancho": "¿Le creés todo lo que [[te dice la IA]]?",
+  "puntos_etiqueta": "Mito: la IA también se equivoca",
+  "puntos": [
+    {"t": "45% con fallas", "s": "Al menos un problema importante"},
+    {"t": "31% mal citado", "s": "Fuentes equivocadas o ausentes"},
+    {"t": "20% con errores", "s": "Datos graves que no eran ciertos"}
+  ],
+  "remate": "Suena segura, [[no siempre acierta.]]",
+  "fuente": "UER y BBC, 22/10/2025",
+  "cierre": "Usala, pero [[revisala]]. ¿Vos chequeás lo que te dice?"
+}
