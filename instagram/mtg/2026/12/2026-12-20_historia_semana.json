@@ -1,0 +1,13 @@
+{
+  "etiqueta": "La semana en IA",
+  "gancho": "4 novedades de IA [[para tu empresa]]",
+  "puntos_etiqueta": "Lo que pasó",
+  "puntos": [
+    {"t": "Productividad +20%", "s": "En los rubros que más usan IA"},
+    {"t": "IA con botón de apagado", "s": "Adobe deja elegir dónde usarla"},
+    {"t": "Asistentes por voz", "s": "Gemini Live 1 y Claude Quick Write"}
+  ],
+  "remate": "La diferencia está en [[cómo trabaja tu equipo]].",
+  "fuente": "Anthropic, Adobe y Google, 15 al 17/12/2026",
+  "cierre": "Te ayudamos a sumar IA [[donde te conviene]]."
+}
