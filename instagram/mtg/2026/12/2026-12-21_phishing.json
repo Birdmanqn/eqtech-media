@@ -1,0 +1,44 @@
+{
+  "cta": "¿Querés saber cómo aplica en tu empresa?",
+  "cta_sub": "Escribinos por mensaje directo · MTG Soluciones IA",
+  "slides": [
+    {
+      "tipo": "portada",
+      "tag": "Explicado simple",
+      "titulo": "¿Qué es el [[phishing]]?",
+      "sub": "Uno de los engaños más comunes para entrar a una empresa no rompe ninguna computadora: te pide que abras la puerta vos.",
+      "swipe": "Deslizá y te lo explicamos fácil →"
+    },
+    {
+      "tag": "Qué es",
+      "titulo": "Un [[cuento del tío]] por mail o mensaje",
+      "textos": [
+        "Alguien se hace pasar por tu banco, un proveedor, un cliente o tu jefe, y te pide algo **con apuro**: tocar un link, poner tu clave o hacer una transferencia.",
+        "Llega por mail, WhatsApp, SMS o llamada. El nombre viene de “fishing”: tiran el anzuelo a ver quién pica."
+      ],
+      "nota": "Con IA, los mensajes falsos ya no tienen faltas de ortografía y pueden imitar el estilo de alguien que conocés."
+    },
+    {
+      "tag": "Por qué le importa a tu empresa",
+      "titulo": "Una de las [[trampas]] más usadas",
+      "textos": [
+        "En 2025, el FBI recibió más de un millón de denuncias por delitos en internet:"
+      ],
+      "stats": [
+        {"n": "Casi 20%", "l": "de las denuncias fue por phishing o suplantación"},
+        {"n": "US$ 3.000 M", "l": "perdidos con mails falsos de “proveedores” o “jefes”"}
+      ],
+      "fuente": "SecurityWeek (informe FBI IC3 2025), 08/04/2026"
+    },
+    {
+      "tag": "Qué hacer",
+      "titulo": "Frená, [[verificá]] y después actuá",
+      "lista": [
+        "Desconfiá del apuro: es la marca del engaño",
+        "Si te piden plata o cambiar un CBU, confirmá por otro canal",
+        "Activá la doble verificación en mail y bancos",
+        "Capacitá al equipo con ejemplos reales"
+      ]
+    }
+  ]
+}
