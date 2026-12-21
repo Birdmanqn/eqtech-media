@@ -1,0 +1,16 @@
+{"seg_por_placa": 6.5, "musica": "tools/eqtech_assets/musica/yourtunes-inspiring-energetic-and-uplifting-sports-330672.mp3",
+ "placas": [
+  {"tag": "LA SEMANA QUE VIENE", "bloques": [
+    {"tipo": "titulo", "lineas": [["Semana corta,", "iv"], ["pero con datos.", "gold"]], "size": 96, "paso": 0},
+    {"tipo": "texto", "t": "Del 21 al 25 de diciembre.", "color": "champ", "paso": 1}
+  ]},
+  {"tag": "LA AGENDA", "bloques": [
+    {"tipo": "tarjeta", "n": "23", "t": "Inflación PCE y PIB", "d": "EE.UU., a las 10:30 (ART).", "paso": 0},
+    {"tipo": "tarjeta", "n": "24", "t": "Wall Street cierra temprano", "d": "A las 15:00 (ART).", "paso": 1},
+    {"tipo": "tarjeta", "n": "25", "t": "Navidad: bolsas cerradas", "d": "Cripto sigue operando.", "paso": 2}
+  ], "fuente": "Fuentes: BEA; NYSE."},
+  {"tag": "TE PREGUNTAMOS", "bloques": [
+    {"tipo": "titulo", "lineas": [["¿Mirás el mercado", "iv"], ["en las fiestas", "iv"], ["o desconectás?", "gold"]], "size": 84, "paso": 0},
+    {"tipo": "texto", "t": "Respondé esta historia.", "color": "champ", "paso": 1}
+  ]}
+ ]}

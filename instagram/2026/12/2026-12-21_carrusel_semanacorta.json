@@ -1,0 +1,29 @@
+{
+ "slides": [
+  {"tag": "LA SEMANA QUE VIENE", "bloques": [
+    {"tipo": "titulo", "lineas": [["Una semana", "iv"], ["corta, pero", "iv"], ["con datos.", "gold"]], "size": 96},
+    {"tipo": "texto", "t": "Del 21 al 25 de diciembre. Agenda, sin pronósticos.", "color": "champ"}
+  ]},
+  {"tag": "MIÉRCOLES 23", "bloques": [
+    {"tipo": "tarjeta", "n": "1", "t": "Inflación PCE de noviembre", "d": "Es la medida de precios que usa la Fed para su meta del 2%. Sale a las 10:30 (ART)."},
+    {"tipo": "tarjeta", "n": "2", "t": "PIB del tercer trimestre", "d": "Tercera estimación del crecimiento de EE.UU. Misma hora."}
+  ], "fuente": "Fuente: Bureau of Economic Analysis (BEA)."},
+  {"tag": "JUEVES 24", "bloques": [
+    {"tipo": "tarjeta", "n": "1", "t": "Wall Street cierra temprano", "d": "La bolsa de Nueva York cierra a las 15:00 (ART)."},
+    {"tipo": "tarjeta", "n": "2", "t": "Europa a media máquina", "d": "Alemania, Suiza e Italia no abren. Londres cierra temprano."}
+  ], "fuente": "Fuentes: NYSE; Newsquawk."},
+  {"tag": "VIERNES 25", "bloques": [
+    {"tipo": "tarjeta", "n": "1", "t": "Navidad: bolsas cerradas", "d": "No operan EE.UU., Reino Unido ni Europa."},
+    {"tipo": "tarjeta", "n": "2", "t": "Vencen opciones de bitcoin", "d": "En Deribit, a las 5:00 (ART). Unos USD 10.000 millones."}
+  ], "fuente": "Fuentes: NYSE; 24/7 Wall St con datos de Deribit, 20/12/2026."},
+  {"tag": "POR QUÉ IMPORTA", "bloques": [
+    {"tipo": "titulo", "lineas": [["Cripto no", "iv"], ["tiene feriados.", "gold"]], "size": 92},
+    {"tipo": "texto", "t": "Las bolsas cierran, pero bitcoin opera las 24 horas, los 365 días del año.", "size": 40, "wrap": 40},
+    {"tipo": "texto", "t": "En las fiestas opera menos gente. Conviene tenerlo en cuenta antes de mirar el precio.", "color": "champ", "size": 40, "wrap": 40}
+  ]},
+  {"tag": "EN EQTECH", "bloques": [
+    {"tipo": "titulo", "lineas": [["Calendario sí,", "iv"], ["bola de cristal no.", "gold"]], "size": 84},
+    {"tipo": "texto", "t": "El viernes te contamos qué pasó. ¿Qué dato querés que sigamos? Escribinos por mensaje directo.", "color": "champ"}
+  ]}
+ ]
+}
