@@ -1,0 +1,13 @@
+{
+  "etiqueta": "Explicado simple · Phishing",
+  "gancho": "Phishing: el [[cuento del tío]] por mail",
+  "puntos_etiqueta": "Cómo te frenás",
+  "puntos": [
+    {"t": "Desconfiá del apuro", "s": "Es la marca del engaño"},
+    {"t": "Verificá por otro canal", "s": "Si te piden plata o cambiar un CBU"},
+    {"t": "Doble verificación", "s": "En el mail y en los bancos"}
+  ],
+  "remate": "Casi [[1 de cada 5]] denuncias al FBI fue por phishing.",
+  "fuente": "SecurityWeek (FBI IC3 2025), 08/04/2026",
+  "cierre": "Capacitamos a tu equipo [[con casos reales]]."
+}
