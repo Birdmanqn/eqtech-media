@@ -1,0 +1,43 @@
+{
+  "cta": "¿Y a vos qué te pasa con la IA?",
+  "cta_sub": "Contanos en los comentarios · MTG Soluciones IA",
+  "slides": [
+    {
+      "tipo": "portada",
+      "tag": "Lo que sentimos",
+      "titulo": "¿Usás IA en el trabajo y [[no lo contás]]?",
+      "sub": "Le pediste ayuda con un mail o un informe y te dio cosa decirlo. Es más común de lo que parece.",
+      "swipe": "Deslizá, no estás solo →"
+    },
+    {
+      "tag": "No sos el único",
+      "titulo": "Casi 1 de cada 3 que la usan [[lo calla]]",
+      "textos": [
+        "Una encuesta les preguntó a 25.000 trabajadores del Reino Unido cómo viven la IA en el trabajo:"
+      ],
+      "stats": [
+        {"n": "31%", "l": "de quienes la usan dice que su empleador no lo sabe"},
+        {"n": "64%", "l": "de quienes la usan cada semana teme que su jefe crea que la IA puede hacer su trabajo"}
+      ],
+      "fuente": "Deloitte (Reino Unido), 16/09/2026"
+    },
+    {
+      "tag": "Qué hay detrás",
+      "titulo": "No es trampa, es [[miedo a que te juzguen]]",
+      "textos": [
+        "A parecer vago. A que piensen que no sabés. A que alguien diga “entonces no te necesitamos”.",
+        "Pero saber qué pedir, revisar la respuesta y hacerse cargo del resultado **sigue siendo trabajo tuyo**."
+      ],
+      "nota": "Cuando se usa a escondidas, nadie puede avisarte qué datos de la empresa conviene no cargar."
+    },
+    {
+      "tag": "Cómo lo vemos en MTG",
+      "titulo": "Mejor [[hablarlo]] que esconderlo",
+      "textos": [
+        "**Si trabajás en equipo:** contá para qué la usás y qué revisaste vos.",
+        "**Si liderás:** preguntá sin retar y acordá reglas simples, como qué herramientas usar y qué datos no cargar.",
+        "La IA acompaña, las personas deciden. Y se empieza de a poco."
+      ]
+    }
+  ]
+}
