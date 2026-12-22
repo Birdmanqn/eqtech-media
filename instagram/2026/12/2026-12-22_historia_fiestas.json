@@ -1,0 +1,16 @@
+{"seg_por_placa": 6.5, "musica": "tools/eqtech_assets/musica/yourtunes-the-corporate-motivation-187027.mp3",
+ "placas": [
+ {"tag": "TU PLATA", "bloques": [
+   {"tipo": "titulo", "lineas": [["Diciembre", "iv"], ["se paga", "iv"], ["en enero.", "gold"]], "size": 104, "paso": 0},
+   {"tipo": "texto", "t": "Lo que pasás con tarjeta ahora llega todo junto.", "color": "champ", "paso": 1}
+ ]},
+ {"tag": "UN TECHO PARA LAS FIESTAS", "bloques": [
+   {"tipo": "tarjeta", "n": "1", "t": "Un número total", "d": "Decidido antes de salir a comprar.", "paso": 0},
+   {"tipo": "tarjeta", "n": "2", "t": "Anotá lo que gastás", "d": "Así sabés cuánto te queda.", "paso": 1},
+   {"tipo": "tarjeta", "n": "3", "t": "Sumá las cuotas", "d": "Las que ya tenés, antes de sumar nuevas.", "paso": 2}
+ ]},
+ {"tag": "CONTANOS", "bloques": [
+   {"tipo": "titulo", "lineas": [["¿Le pusiste", "iv"], ["techo a tus", "iv"], ["gastos de fiestas?", "gold"]], "size": 84, "paso": 0},
+   {"tipo": "texto", "t": "Respondé esta historia y contanos.", "color": "champ", "paso": 1}
+ ]}
+]}

@@ -1,0 +1,29 @@
+{"slides": [
+ {"tag": "TU PLATA", "bloques": [
+   {"tipo": "titulo", "lineas": [["Diciembre", "iv"], ["se paga", "iv"], ["en enero.", "gold"]], "size": 104},
+   {"tipo": "texto", "t": "Regalos, cenas, salidas. Lo que pasás con tarjeta estas semanas llega todo junto en el próximo resumen.", "color": "champ"}
+ ]},
+ {"tag": "LO QUE PASA", "bloques": [
+   {"tipo": "titulo", "lineas": [["Cada gasto", "iv"], ["parece chico.", "gold"]], "size": 92},
+   {"tipo": "texto", "t": "Un regalo acá, una juntada allá. Ninguno solo asusta.", "size": 40, "wrap": 40},
+   {"tipo": "texto", "t": "El problema es la suma, y que la ves recién cuando cierra la tarjeta.", "color": "champ", "size": 40, "wrap": 40}
+ ]},
+ {"tag": "LA IDEA", "bloques": [
+   {"tipo": "titulo", "lineas": [["Ponele un", "iv"], ["techo antes", "iv"], ["de gastar.", "gold"]], "size": 96},
+   {"tipo": "texto", "t": "Un número total para las fiestas, decidido con la cabeza fría y no en la caja del negocio.", "size": 40, "wrap": 40},
+   {"tipo": "texto", "t": "No es para no disfrutar: es para disfrutar sin sorpresas.", "color": "champ", "size": 40, "wrap": 40}
+ ]},
+ {"tag": "CÓMO ARMARLO", "bloques": [
+   {"tipo": "tarjeta", "n": "1", "t": "Hacé la lista", "d": "Regalos, comidas, salidas. Con un monto al lado de cada uno."},
+   {"tipo": "tarjeta", "n": "2", "t": "Anotá lo que vas gastando", "d": "En el celular alcanza. Así sabés cuánto te queda."},
+   {"tipo": "tarjeta", "n": "3", "t": "Ojo con las cuotas", "d": "Sumá las que ya tenés antes de agregar nuevas."}
+ ]},
+ {"tag": "LO EMOCIONAL", "bloques": [
+   {"tipo": "titulo", "lineas": [["Dar no tiene", "iv"], ["que doler", "iv"], ["en febrero.", "gold"]], "size": 90},
+   {"tipo": "texto", "t": "En las fiestas se mezcla el cariño con la plata, y cuesta decir que no. Un límite claro te saca esa presión de encima.", "size": 40, "wrap": 40}
+ ]},
+ {"tag": "EN EQTECH", "bloques": [
+   {"tipo": "titulo", "lineas": [["Disfrutá hoy,", "iv"], ["sin pagarlo", "iv"], ["de más mañana.", "gold"]], "size": 88},
+   {"tipo": "texto", "t": "¿Le pusiste techo a los gastos de las fiestas? Contanos por mensaje directo.", "color": "champ"}
+ ]}
+]}
