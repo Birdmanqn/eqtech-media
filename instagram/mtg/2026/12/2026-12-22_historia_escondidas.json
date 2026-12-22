@@ -1,0 +1,13 @@
+{
+  "etiqueta": "Lo que sentimos · Trabajo",
+  "gancho": "¿Usás IA en el trabajo y [[no lo contás]]?",
+  "puntos_etiqueta": "No sos el único",
+  "puntos": [
+    {"t": "31% lo calla", "s": "De quienes usan IA en el Reino Unido"},
+    {"t": "Da miedo el juicio", "s": "A parecer vago o a que piensen que no sabés"},
+    {"t": "Sigue siendo tuyo", "s": "Vos pedís, revisás y te hacés cargo"}
+  ],
+  "remate": "Mejor [[hablarlo]] que esconderlo.",
+  "fuente": "Deloitte (Reino Unido), 16/09/2026",
+  "cierre": "¿Y a vos [[qué te pasa]] con la IA? Contanos."
+}
