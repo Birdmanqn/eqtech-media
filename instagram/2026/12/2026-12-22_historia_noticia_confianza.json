@@ -1,0 +1,16 @@
+{"seg_por_placa": 6.5,
+ "placas": [
+ {"tag": "LO DE HOY", "bloques": [
+   {"tipo": "titulo", "lineas": [["La confianza", "iv"], ["del consumidor en", "iv"], ["EE.UU. cayó a 92,2", "gold"]], "size": 84, "paso": 0},
+   {"tipo": "texto", "t": "Bajó 10,2 puntos frente a noviembre, bastante peor de lo que se esperaba.", "color": "champ", "paso": 1}
+ ], "fuente": "Fuente: The Conference Board, 22/12/2026"},
+ {"tag": "LO DE HOY", "bloques": [
+   {"tipo": "tarjeta", "n": "1", "t": "Situación actual: 119,9", "d": "Bajó 11,4 puntos en el mes.", "paso": 0},
+   {"tipo": "tarjeta", "n": "2", "t": "Expectativas: 73,8", "d": "Bajó 9,2 puntos: los hogares miran los próximos meses con más dudas.", "paso": 1},
+   {"tipo": "texto", "t": "El consumo es el motor principal de la economía de EE.UU., por eso este dato se sigue de cerca.", "paso": 2}
+ ], "fuente": "Fuente: The Conference Board, 22/12/2026"},
+ {"tag": "LO DE HOY", "bloques": [
+   {"tipo": "titulo", "lineas": [["¿Te enteraste?", "iv"], ["Respondé", "iv"], ["esta historia.", "gold"]], "size": 96, "paso": 0},
+   {"tipo": "texto", "t": "El viernes, el resumen de la semana.", "color": "champ", "paso": 1}
+ ]}
+]}
