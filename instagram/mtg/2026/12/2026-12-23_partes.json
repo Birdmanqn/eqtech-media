@@ -1,0 +1,45 @@
+{
+  "slides": [
+    {
+      "tipo": "portada",
+      "tag": "Servicios · IA en tu empresa",
+      "titulo": "Partes de trabajo [[sin papeleo]]",
+      "sub": "Cómo usar IA para que tu equipo dicte el parte desde el celular y la oficina lo reciba ordenado.",
+      "swipe": "Deslizá para ver el paso a paso →"
+    },
+    {
+      "tag": "Qué es",
+      "titulo": "El técnico habla, [[la IA ordena]]",
+      "textos": [
+        "Al terminar, el técnico cuenta en un audio qué hizo. La IA lo pasa a texto y completa el parte: **cliente, equipo, horas, repuestos y pendientes**.",
+        "Hoy ese trabajo se lleva buena parte de la semana:"
+      ],
+      "stats": [
+        {"n": "+7 h", "l": "por semana pierde un técnico en carga manual y resúmenes"},
+        {"n": "30%", "l": "de su jornada va a papeleo y buscar datos; 28%, al servicio"}
+      ],
+      "fuente": "Encuesta de Salesforce (vende este tipo de herramienta) a 350 técnicos de EE.UU., 09/04/2025"
+    },
+    {
+      "tag": "Paso a paso",
+      "titulo": "Cómo lo [[encaramos en MTG]]",
+      "lista": [
+        "Miramos cómo viaja hoy un parte, del campo a la factura",
+        "Arrancamos con un solo tipo de trabajo y pocos técnicos",
+        "La IA arma el parte; el técnico lo revisa y lo confirma",
+        "Medimos horas de carga y días hasta facturar"
+      ],
+      "nota": "¿Sin señal en el campo? El audio se graba igual y se procesa cuando vuelve la conexión."
+    },
+    {
+      "tag": "Qué hacer",
+      "titulo": "Para [[arrancar]] esta semana",
+      "lista": [
+        "Juntá diez partes reales y marcá qué datos faltan siempre",
+        "Definí los campos que sí o sí tienen que estar",
+        "Preguntale a tu equipo cuánto tarda en completarlos",
+        "Decidí quién revisa antes de que el parte llegue al cliente"
+      ]
+    }
+  ]
+}
