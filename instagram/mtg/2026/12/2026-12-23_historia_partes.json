@@ -1,0 +1,13 @@
+{
+  "etiqueta": "IA en tu empresa · Servicios",
+  "gancho": "¿Y si el parte de trabajo [[se dictara]] por audio?",
+  "puntos_etiqueta": "Por qué y cómo",
+  "puntos": [
+    {"t": "Más de 7 h por semana", "s": "Pierde un técnico en carga manual (EE.UU.)"},
+    {"t": "Un audio alcanza", "s": "La IA completa equipo, horas y repuestos"},
+    {"t": "El técnico confirma", "s": "Revisa el parte antes de mandarlo"}
+  ],
+  "remate": "Menos papeleo, [[más oficio]]",
+  "fuente": "Encuesta de Salesforce, 09/04/2025",
+  "cierre": "Te ayudamos a [[arrancar]] con un solo tipo de trabajo."
+}
