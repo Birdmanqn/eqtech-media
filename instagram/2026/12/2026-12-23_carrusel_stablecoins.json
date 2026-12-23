@@ -1,0 +1,33 @@
+{
+ "slides": [
+  {"tag": "CRIPTO EN SIMPLE", "bloques": [
+    {"tipo": "titulo", "lineas": [["¿Qué es una", "iv"], ["stablecoin?", "gold"]], "size": 100},
+    {"tipo": "texto", "t": "Una cripto que busca valer siempre lo mismo. Casi siempre, un dólar.", "color": "champ"}
+  ]},
+  {"tag": "LA IDEA", "bloques": [
+    {"tipo": "titulo", "lineas": [["Un dólar", "iv"], ["digital.", "gold"]], "size": 100},
+    {"tipo": "texto", "t": "Circula en una blockchain como cualquier cripto, pero su precio está atado a una moneda tradicional, en general el dólar.", "size": 40, "wrap": 40},
+    {"tipo": "texto", "t": "No está pensada para subir ni bajar: la idea es que no se mueva.", "color": "champ", "size": 40, "wrap": 40}
+  ]},
+  {"tag": "CÓMO SE SOSTIENE", "bloques": [
+    {"tipo": "tarjeta", "n": "1", "t": "Con reservas", "d": "El emisor guarda efectivo y bonos por cada moneda. Ej.: USDT y USDC."},
+    {"tipo": "tarjeta", "n": "2", "t": "Con otras cripto", "d": "Se deposita más cripto de la necesaria, para cubrir caídas."},
+    {"tipo": "tarjeta", "n": "3", "t": "Algorítmicas", "d": "Un mecanismo automático intenta sostener el precio."}
+  ]},
+  {"tag": "LOS NÚMEROS", "bloques": [
+    {"tipo": "titulo", "lineas": [["Más de", "iv"], ["US$ 230.000", "gold"], ["millones.", "gold"]], "size": 92},
+    {"tipo": "texto", "t": "Es lo que suman en circulación USDT y USDC, las dos stablecoins más grandes.", "size": 40, "wrap": 40},
+    {"tipo": "texto", "t": "Hoy son la 3.ª y la 4.ª cripto por capitalización.", "color": "champ", "size": 40, "wrap": 40}
+  ], "fuente": "Fuente: CoinMarketCap, 23/12/2026"},
+  {"tag": "EL RIESGO", "bloques": [
+    {"tipo": "titulo", "lineas": [["Estable no es", "iv"], ["sin riesgo.", "gold"]], "size": 92},
+    {"tipo": "texto", "t": "Mayo de 2022: TerraUSD, una algorítmica, perdió la paridad y llegó a cotizar 60 centavos.", "size": 38, "wrap": 42},
+    {"tipo": "texto", "t": "Marzo de 2023: USDC se despegó del dólar por unos días al quebrar Silicon Valley Bank, donde tenía parte de sus reservas.", "size": 38, "wrap": 42},
+    {"tipo": "texto", "t": "Todo depende de quién la emite y qué la respalda.", "color": "champ", "size": 38, "wrap": 42}
+  ], "fuente": "Fuentes: Bloomberg (10/5/2022), Circle (12/3/2023)"},
+  {"tag": "EN EQTECH", "bloques": [
+    {"tipo": "titulo", "lineas": [["Entender", "iv"], ["antes de usar.", "gold"]], "size": 92},
+    {"tipo": "texto", "t": "¿Qué otro concepto cripto querés que expliquemos? Contanos por mensaje directo.", "color": "champ"}
+  ]}
+ ]
+}

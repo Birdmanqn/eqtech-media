@@ -1,0 +1,16 @@
+{"seg_por_placa": 6.5, "musica": "tools/eqtech_assets/musica/spoot-soft-corporate-12038.mp3",
+ "placas": [
+  {"tag": "CRIPTO EN SIMPLE", "bloques": [
+    {"tipo": "titulo", "lineas": [["¿Qué es una", "iv"], ["stablecoin?", "gold"]], "size": 100, "paso": 0},
+    {"tipo": "texto", "t": "Una cripto que busca valer siempre un dólar.", "color": "champ", "paso": 1}
+  ]},
+  {"tag": "CÓMO SE SOSTIENE", "bloques": [
+    {"tipo": "tarjeta", "n": "1", "t": "Con reservas", "d": "Efectivo y bonos detrás.", "paso": 0},
+    {"tipo": "tarjeta", "n": "2", "t": "Con otras cripto", "d": "Depositadas de más.", "paso": 1},
+    {"tipo": "tarjeta", "n": "3", "t": "Algorítmicas", "d": "Un mecanismo automático.", "paso": 2}
+  ]},
+  {"tag": "TU TURNO", "bloques": [
+    {"tipo": "titulo", "lineas": [["Estable no es", "iv"], ["sin riesgo.", "gold"]], "size": 92, "paso": 0},
+    {"tipo": "texto", "t": "¿Alguna vez usaste una stablecoin? Respondé esta historia.", "color": "champ", "paso": 1}
+  ]}
+ ]}

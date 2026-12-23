@@ -1,0 +1,19 @@
+¿Qué es una stablecoin? 🪙
+
+Es una cripto que busca valer siempre lo mismo: casi siempre, un dólar. Circula en una blockchain como cualquier otra, pero no está pensada para subir ni bajar.
+
+🔹 Con reservas: el emisor guarda efectivo y bonos por cada moneda (USDT y USDC son las más grandes).
+🔹 Con otras cripto: se deposita más de lo necesario para cubrir caídas.
+🔹 Algorítmicas: un mecanismo automático intenta sostener el precio.
+🔹 Entre USDT y USDC suman más de US$ 230.000 millones en circulación (CoinMarketCap, 23/12).
+🔹 Estable no es sin riesgo: en 2022 TerraUSD perdió la paridad y en 2023 USDC se despegó unos días cuando quebró Silicon Valley Bank.
+
+Todo depende de quién la emite y qué la respalda.
+
+¿Qué otro concepto cripto querés que expliquemos? Dejalo en los comentarios o escribinos por mensaje directo.
+
+Fuentes: CoinMarketCap, Bloomberg, Circle.
+
+#Cripto #Stablecoins #EducacionFinanciera #CriptoEnSimple #EQTech
+
+⚠️ Contenido informativo. No constituye recomendación de inversión.
