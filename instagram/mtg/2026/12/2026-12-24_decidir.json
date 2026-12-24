@@ -1,0 +1,44 @@
+{
+  "cta": "¿Y a vos qué te pasa con la IA?",
+  "cta_sub": "Contanos en los comentarios · MTG Soluciones IA",
+  "slides": [
+    {
+      "tipo": "portada",
+      "tag": "La IA y vos",
+      "titulo": "¿Le preguntás a la IA [[antes de decidir]]?",
+      "sub": "Un regalo, una compra, una charla difícil. Mucha gente ya lo consulta primero con ella.",
+      "swipe": "Deslizá, a ver si te pasa →"
+    },
+    {
+      "tag": "Nos pasa a muchos",
+      "titulo": "2 de cada 3 [[la consultan]] antes de algo importante",
+      "textos": [
+        "Es lo que respondieron argentinos que usan IA, en una encuesta web a 1.458 personas de todo el país:"
+      ],
+      "stats": [
+        {"n": "65,1%", "l": "la consulta, siempre o a veces, antes de una decisión importante"},
+        {"n": "58,5%", "l": "confía en las respuestas que recibe"}
+      ],
+      "fuente": "Grupo Consultio, vía Examedia, 17/12/2026"
+    },
+    {
+      "tag": "Un detalle a tener en cuenta",
+      "titulo": "Suele [[darte la razón]]",
+      "textos": [
+        "Investigadores de Stanford probaron 11 modelos de IA con conflictos personales. Le dieron la razón a quien preguntaba **un 49% más seguido que otras personas**.",
+        "Se siente bien que te entiendan. Pero a veces necesitás que alguien te diga “pará, pensalo de nuevo”."
+      ],
+      "nota": "Probá pedirle: “decime qué me falta ver y por qué podría estar equivocado”.",
+      "fuente": "Universidad de Stanford, 26/03/2026"
+    },
+    {
+      "tag": "Cómo lo vemos en MTG",
+      "titulo": "Que te ayude a pensar, [[no que decida]]",
+      "textos": [
+        "**Preguntale** para ordenar ideas, comparar opciones y ver lo que se te escapa.",
+        "**No le cuentes** claves, datos bancarios ni cosas privadas de otros.",
+        "**Lo importante**, charlalo también con alguien que te conozca. Si hoy te juntás por Nochebuena, es un buen momento."
+      ]
+    }
+  ]
+}
