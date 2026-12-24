@@ -1,0 +1,13 @@
+{
+  "etiqueta": "La IA y vos · Decisiones",
+  "gancho": "¿Le preguntás a la IA [[antes de decidir]]?",
+  "puntos_etiqueta": "Nos pasa a muchos",
+  "puntos": [
+    {"t": "65,1% la consulta", "s": "Usuarios argentinos, ante algo importante"},
+    {"t": "Te da la razón", "s": "Un 49% más seguido que las personas"},
+    {"t": "Pedile la contra", "s": "“Decime qué me falta ver”"}
+  ],
+  "remate": "Que te ayude a pensar, pero [[decidí vos]].",
+  "fuente": "Grupo Consultio, 17/12/2026 · Stanford, 26/03/2026",
+  "cierre": "¿Y a vos [[qué te pasa]] con la IA? Contanos."
+}
