@@ -1,0 +1,24 @@
+{"slides": [
+ {"tag": "PLATA Y EMOCIONES", "bloques": [
+  {"tipo": "titulo", "lineas": [["En la mesa", "iv"], ["de Navidad,", "iv"], ["¿se habla de plata?", "gold"]], "size": 88},
+  {"tipo": "texto", "t": "En muchas familias es el tema que nadie toca. Y eso también tiene un costo.", "color": "champ"}]},
+ {"tag": "POR QUÉ CUESTA", "bloques": [
+  {"tipo": "titulo", "lineas": [["Vergüenza,", "iv"], ["miedo y", "iv"], ["comparación.", "gold"]], "size": 92},
+  {"tipo": "texto", "t": "Nos enseñaron que preguntar por plata es de mala educación. Hablar de deudas se siente como admitir un fracaso.", "size": 40, "wrap": 40},
+  {"tipo": "texto", "t": "Y nadie quiere quedar abajo en la comparación.", "color": "champ", "size": 40, "wrap": 40}]},
+ {"tag": "LO QUE SE PIERDE", "bloques": [
+  {"tipo": "titulo", "lineas": [["El silencio", "iv"], ["no ahorra.", "gold"]], "size": 100},
+  {"tipo": "texto", "t": "Cuando no se habla, cada uno aprende solo y a los golpes. Los errores se repiten de generación en generación.", "size": 40, "wrap": 40},
+  {"tipo": "texto", "t": "Y las decisiones grandes se toman sin conversar.", "color": "champ", "size": 40, "wrap": 40}]},
+ {"tag": "CÓMO EMPEZAR", "bloques": [
+  {"tipo": "tarjeta", "n": "1", "t": "Contá experiencias, no números", "d": "Qué te costó, qué aprendiste. Nadie tiene que mostrar su sueldo."},
+  {"tipo": "tarjeta", "n": "2", "t": "Preguntá sin juzgar", "d": "\"¿Cómo hiciste para…?\" abre más que \"¿por qué gastaste en…?\""},
+  {"tipo": "tarjeta", "n": "3", "t": "Hablá de objetivos", "d": "Un viaje, una casa, estar tranquilos. Es más fácil que hablar de cifras."}]},
+ {"tag": "EL CONSEJO DE SOBREMESA", "bloques": [
+  {"tipo": "titulo", "lineas": [["Escuchar no es", "iv"], ["decidir.", "gold"]], "size": 96},
+  {"tipo": "texto", "t": "Siempre hay alguien que \"sabe\" dónde poner la plata. Podés escuchar con interés y preguntar de dónde sale el dato.", "size": 40, "wrap": 40},
+  {"tipo": "texto", "t": "Lo que se decide apurado entre el brindis y el postre, mejor pensarlo con calma.", "color": "champ", "size": 40, "wrap": 40}]},
+ {"tag": "EN EQTECH", "bloques": [
+  {"tipo": "titulo", "lineas": [["La plata también", "iv"], ["se conversa.", "gold"]], "size": 88},
+  {"tipo": "texto", "t": "¿En tu familia se habla de plata? Contanos por mensaje directo.", "color": "champ"}]}
+]}

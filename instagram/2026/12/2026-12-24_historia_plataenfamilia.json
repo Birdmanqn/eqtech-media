@@ -1,0 +1,13 @@
+{"seg_por_placa": 6.5, "musica": "tools/eqtech_assets/musica/yourtunes-inspiring-energetic-and-uplifting-sports-330672.mp3",
+ "placas": [
+  {"tag": "PLATA Y EMOCIONES", "bloques": [
+   {"tipo": "titulo", "lineas": [["¿En tu mesa", "iv"], ["se habla", "iv"], ["de plata?", "gold"]], "size": 104, "paso": 0},
+   {"tipo": "texto", "t": "En muchas familias es tema tabú.", "color": "champ", "paso": 1}]},
+  {"tag": "CÓMO EMPEZAR", "bloques": [
+   {"tipo": "tarjeta", "n": "1", "t": "Experiencias, no números", "d": "Nadie tiene que mostrar su sueldo.", "paso": 0},
+   {"tipo": "tarjeta", "n": "2", "t": "Preguntá sin juzgar", "d": "\"¿Cómo hiciste para…?\"", "paso": 1},
+   {"tipo": "tarjeta", "n": "3", "t": "Hablá de objetivos", "d": "Más fácil que hablar de cifras.", "paso": 2}]},
+  {"tag": "CONTANOS", "bloques": [
+   {"tipo": "titulo", "lineas": [["¿Quién te enseñó", "iv"], ["a manejar", "iv"], ["la plata?", "gold"]], "size": 92, "paso": 0},
+   {"tipo": "texto", "t": "Respondé esta historia y contanos.", "color": "champ", "paso": 1}]}
+ ]}
