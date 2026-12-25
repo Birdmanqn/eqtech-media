@@ -1,0 +1,19 @@
+{
+ "seg_por_placa": 6.5,
+ "musica": "tools/eqtech_assets/musica/yourtunes-digital-corporate-technology-135523.mp3",
+ "placas": [
+  {"tag": "RESUMEN DE LA SEMANA", "bloques": [
+    {"tipo": "titulo", "lineas": [["Lo que pasó", "iv"], ["esta", "iv"], ["semana.", "gold"]], "size": 104, "paso": 0},
+    {"tipo": "texto", "t": "Del 21 al 24 de diciembre.", "color": "champ", "paso": 1}
+  ]},
+  {"tag": "LOS DATOS", "bloques": [
+    {"tipo": "tarjeta", "n": "Mi", "t": "Inflación PCE: 3,8%", "d": "EE.UU., noviembre, interanual.", "paso": 0},
+    {"tipo": "tarjeta", "n": "Ju", "t": "Dow Jones: 50.539", "d": "Cierre de la media jornada.", "paso": 1},
+    {"tipo": "tarjeta", "n": "₿", "t": "Bitcoin: USD 50.204", "d": "+12,9% en 7 días.", "paso": 2}
+  ], "fuente": "Fuentes: BEA; AP; CoinMarketCap, 25/12/2026."},
+  {"tag": "EN EQTECH", "bloques": [
+    {"tipo": "titulo", "lineas": [["Informarse", "iv"], ["no es adivinar.", "gold"]], "size": 96, "paso": 0},
+    {"tipo": "texto", "t": "Mirá el carrusel completo en el perfil.", "color": "champ", "paso": 1}
+  ]}
+ ]
+}

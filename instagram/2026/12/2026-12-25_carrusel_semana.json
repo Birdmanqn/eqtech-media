@@ -1,0 +1,33 @@
+{
+ "slides": [
+  {"tag": "RESUMEN DE LA SEMANA", "bloques": [
+    {"tipo": "titulo", "lineas": [["Lo que pasó", "iv"], ["esta", "iv"], ["semana.", "gold"]], "size": 104},
+    {"tipo": "texto", "t": "Del 21 al 24 de diciembre. El lunes te contamos la agenda; esto es lo que pasó.", "color": "champ"}
+  ]},
+  {"tag": "MIÉRCOLES 23 · EE.UU.", "bloques": [
+    {"tipo": "tarjeta", "n": "1", "t": "Inflación PCE: 3,8%", "d": "Noviembre, interanual. La núcleo subió a 3,4%, la más alta en unos tres años."},
+    {"tipo": "tarjeta", "n": "2", "t": "PIB: 4,3% anualizado", "d": "Tercera estimación del tercer trimestre, sin cambios frente a la anterior."}
+  ], "fuente": "Fuentes: BEA vía Babypips y NAW, 23/12/2026."},
+  {"tag": "WALL STREET", "bloques": [
+    {"tipo": "titulo", "lineas": [["El Dow cerró", "iv"], ["en 50.539.", "gold"]], "size": 96},
+    {"tipo": "texto", "t": "Fue en la media jornada del jueves 24. El miércoles, EE.UU. y China extendieron seis meses su tregua comercial, hasta el 10 de julio.", "size": 40, "wrap": 40}
+  ], "fuente": "Fuentes: AP vía BNN Bloomberg, 23/12; The Motley Fool, 24/12/2026."},
+  {"tag": "CRIPTO", "bloques": [
+    {"tipo": "tarjeta", "n": "₿", "t": "Bitcoin: USD 50.204", "d": "+12,9% en 7 días."},
+    {"tipo": "tarjeta", "n": "Ξ", "t": "Ethereum: USD 1.604", "d": "+11,4% en 7 días."},
+    {"tipo": "texto", "t": "El martes 22 BTC subió más de 8%, en coincidencia con notas de Anthropic sobre wallets resistentes a la computación cuántica.", "size": 34, "wrap": 46}
+  ], "fuente": "Fuentes: CoinMarketCap, 25/12/2026, 8:33 (ART); Investing.com, 23/12."},
+  {"tag": "EN LA REGIÓN", "bloques": [
+    {"tipo": "tarjeta", "n": "1", "t": "Colombia: impuesto del 5%", "d": "Único, a cripto no declaradas. Lo aprobó el Congreso; falta la firma presidencial."},
+    {"tipo": "tarjeta", "n": "2", "t": "Ecuador: stablecoins", "d": "La Asamblea las sumó al sistema de pagos, con reservas auditadas. No reemplazan al dólar."}
+  ], "fuente": "Fuentes: CriptoNoticias; Bloomberg Línea; El Comercio, 21-22/12/2026."},
+  {"tag": "EN ARGENTINA", "bloques": [
+    {"tipo": "tarjeta", "n": "1", "t": "BCRA suspendió un banco", "d": "Banco Masventas (Salta y Jujuy), por 30 días. El Galicia toma los depósitos."},
+    {"tipo": "tarjeta", "n": "2", "t": "Exchanges y apuestas", "d": "Diputados aprobó que no operen con sitios de apuestas ilegales. Vuelve al Senado."}
+  ], "fuente": "Fuentes: BCRA; CriptoNoticias; Gambling Insider, 22-23/12/2026."},
+  {"tag": "EN RESUMEN", "bloques": [
+    {"tipo": "titulo", "lineas": [["Semana corta,", "iv"], ["datos fuertes.", "gold"]], "size": 96},
+    {"tipo": "texto", "t": "La inflación de EE.UU. sigue alta, las bolsas subieron y cripto rebotó. ¿Qué dato querés que sigamos? Escribinos por mensaje directo.", "color": "champ", "size": 40, "wrap": 40}
+  ]}
+ ]
+}
