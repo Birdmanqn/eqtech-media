@@ -1,0 +1,13 @@
+{
+  "etiqueta": "Resumen de seguridad · La semana",
+  "gancho": "¿Sabés [[qué proveedores]] entran a tus sistemas?",
+  "puntos_etiqueta": "Lo que pasó esta semana",
+  "puntos": [
+    {"t": "Entraron por proveedores", "s": "Casos Dicker Data (Australia) y Sompo (Japón)"},
+    {"t": "Actualizá tu iPhone", "s": "iOS 27.3.1 corrige una falla ya usada"},
+    {"t": "Mails falsos de LastPass", "s": "Roban la clave y el código en el momento"}
+  ],
+  "remate": "¿Un aviso? [[No toques el link.]]",
+  "fuente": "Dicker Data, SecurityWeek, BleepingComputer, 21-23/12/26",
+  "cierre": "Te ayudamos a revisar [[quién tiene acceso]] a tus sistemas."
+}
