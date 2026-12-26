@@ -1,0 +1,46 @@
+{
+  "cta": "¿Querés saber cómo aplica en tu empresa?",
+  "cta_sub": "Escribinos por mensaje directo · MTG Soluciones IA",
+  "slides": [
+    {
+      "tipo": "portada",
+      "tag": "¿Mito o verdad?",
+      "titulo": "“Si es su voz, [[es él]]”",
+      "sub": "Te llega un audio de tu jefe pidiendo una transferencia. Es su voz, su tono, su forma de hablar. ¿Alcanza para creerle?",
+      "swipe": "Deslizá para ver la respuesta →"
+    },
+    {
+      "tag": "La respuesta",
+      "titulo": "[[Mito.]] Hoy una voz se puede copiar",
+      "textos": [
+        "Con una grabación corta, un programa de IA puede imitar la voz de una persona y hacerle decir **cualquier cosa**.",
+        "Esa grabación puede salir de un video en redes, una entrevista o un audio reenviado."
+      ],
+      "nota": "La voz ya no sirve, por sí sola, para confirmar quién te habla.",
+      "fuente": "Comisión Federal de Comercio de EE.UU. (FTC), 20/03/2023"
+    },
+    {
+      "tag": "El dato",
+      "titulo": "El oído [[se confunde]] más de lo que creemos",
+      "textos": [
+        "Investigadores de la Universidad de California en Berkeley hicieron escuchar voces reales y copiadas con IA a unas 600 personas en total:"
+      ],
+      "stats": [
+        {"n": "80%", "l": "de las veces creyeron que la copia y la voz real eran la misma persona"},
+        {"n": "60%", "l": "de las veces, apenas, reconocieron que una voz era de IA"}
+      ],
+      "nota": "Son valores aproximados. Adivinar al azar daría 50%.",
+      "fuente": "Scientific Reports, 31/03/2025"
+    },
+    {
+      "tag": "Qué hacer",
+      "titulo": "Ante un pedido de plata, [[cortá y llamá]]",
+      "lista": [
+        "Llamá vos, al número que ya tenés agendado",
+        "Pedí una segunda aprobación para pagos y cambios de CBU",
+        "Acordá una palabra clave con tu equipo y tu familia",
+        "Si te apuran o te piden secreto, desconfiá"
+      ]
+    }
+  ]
+}
