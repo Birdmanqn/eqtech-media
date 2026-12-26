@@ -1,0 +1,22 @@
+{
+  "etiqueta": "¿Mito o verdad? · Voces con IA",
+  "gancho": "Si es su voz, [[¿seguro que es él?]]",
+  "puntos_etiqueta": "Mito: la voz se puede copiar",
+  "puntos": [
+    {
+      "t": "80% de las veces",
+      "s": "Creyeron que la copia era la voz real"
+    },
+    {
+      "t": "Apenas 60%",
+      "s": "De las veces notaron que era IA"
+    },
+    {
+      "t": "Cortá y llamá vos",
+      "s": "Al número que ya tenés agendado"
+    }
+  ],
+  "remate": "¿Te piden plata? [[Confirmá primero.]]",
+  "fuente": "Scientific Reports, 31/03/2025 (valores aprox.)",
+  "cierre": "¿Ya tenés una [[palabra clave]] con tu equipo y tu familia?"
+}
