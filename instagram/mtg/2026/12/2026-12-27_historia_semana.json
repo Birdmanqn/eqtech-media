@@ -1,0 +1,13 @@
+{
+  "etiqueta": "La semana en IA",
+  "gancho": "¿Y si la IA [[tomara nota]] en tu próxima reunión?",
+  "puntos_etiqueta": "Lo que pasó",
+  "puntos": [
+    {"t": "Reuniones con resumen", "s": "ChatGPT anota y arma las tareas"},
+    {"t": "94% de errores hallados", "s": "Claude, en una prueba de 540 páginas"},
+    {"t": "Traductor gratuito", "s": "Proton: 75 idiomas, acepta PDF y Word"}
+  ],
+  "remate": "La IA anota. [[Vos decidís.]]",
+  "fuente": "Neowin, Anthropic y TechCrunch, 21 al 23/12/2026",
+  "cierre": "Te ayudamos a sumar IA [[a tu trabajo]]."
+}
