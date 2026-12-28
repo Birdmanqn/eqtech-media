@@ -1,0 +1,12 @@
+{
+  "etiqueta": "Explicado simple · La nube",
+  "gancho": "La nube es como [[alquilar un depósito]]",
+  "puntos_etiqueta": "Cuidá la llave",
+  "puntos": [
+    {"t": "Doble verificación", "s": "Activala en todas las cuentas"},
+    {"t": "Accesos al día", "s": "Sacá a quienes ya no trabajan con vos"},
+    {"t": "Otra copia aparte", "s": "Y probá recuperarla"}
+  ],
+  "remate": "La llave [[la tenés vos.]]",
+  "cierre": "¿Sabés [[qué guarda]] tu empresa en la nube?"
+}
