@@ -1,0 +1,45 @@
+{
+  "cta": "¿Querés saber cómo aplica en tu empresa?",
+  "cta_sub": "Escribinos por mensaje directo · MTG Soluciones IA",
+  "slides": [
+    {
+      "tipo": "portada",
+      "tag": "Explicado simple",
+      "titulo": "¿Qué es [[la nube]]?",
+      "sub": "La usás todos los días, aunque nunca la hayas contratado. Y no está en el cielo: tiene edificios, cables y dueños.",
+      "swipe": "Deslizá y te lo explicamos fácil →"
+    },
+    {
+      "tag": "Qué es y cómo funciona",
+      "titulo": "Es como [[alquilar un depósito]]",
+      "textos": [
+        "En vez de guardar todo en la computadora de tu oficina, lo guardás en computadoras de otra empresa, y entrás por internet **desde donde estés**.",
+        "Vos pagás por el espacio que usás. Del edificio, la luz y las máquinas se ocupa el dueño del depósito."
+      ],
+      "nota": "Tu correo, las fotos del celular y los asistentes de IA como ChatGPT, Gemini o Claude funcionan así."
+    },
+    {
+      "tag": "Por qué le importa a tu empresa",
+      "titulo": "En Europa ya la usa [[más de la mitad]]",
+      "textos": [
+        "En la Unión Europea, el 53% de las empresas de 10 o más empleados pagó servicios en la nube en 2025. En 2014 era el 18%. Entre las que la usan:"
+      ],
+      "stats": [
+        {"n": "85%", "l": "la usa para el correo"},
+        {"n": "72%", "l": "para guardar archivos"}
+      ],
+      "nota": "Ojo: el depósito es de otro, pero **la llave es tuya**. Quién entra y qué se guarda lo decidís vos.",
+      "fuente": "Euronews (datos de Eurostat), 10/12/2026"
+    },
+    {
+      "tag": "Qué hacer",
+      "titulo": "Cuidá [[la llave]] del depósito",
+      "lista": [
+        "Anotá qué guarda tu empresa en la nube y dónde",
+        "Activá la doble verificación en todas las cuentas",
+        "Sacá los accesos de quienes ya no trabajan con vos",
+        "Tené otra copia aparte y probá recuperarla"
+      ]
+    }
+  ]
+}
