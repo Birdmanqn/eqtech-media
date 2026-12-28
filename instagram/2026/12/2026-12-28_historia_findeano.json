@@ -1,0 +1,16 @@
+{"seg_por_placa": 6.5, "musica": "tools/eqtech_assets/musica/yourtunes-feel-the-touch-185374.mp3",
+ "placas": [
+  {"tag": "LA SEMANA QUE VIENE", "bloques": [
+    {"tipo": "titulo", "lineas": [["La última", "iv"], ["semana del año.", "gold"]], "size": 96, "paso": 0},
+    {"tipo": "texto", "t": "Del 28/12 al 1/1, en hora argentina.", "color": "champ", "paso": 1}
+  ]},
+  {"tag": "LA AGENDA", "bloques": [
+    {"tipo": "tarjeta", "n": "30", "t": "Minutas de la Fed", "d": "A las 16:00.", "paso": 0},
+    {"tipo": "tarjeta", "n": "31", "t": "Desempleo en EE.UU.", "d": "Pedidos de subsidio, a las 10:30.", "paso": 1},
+    {"tipo": "tarjeta", "n": "1", "t": "Año Nuevo: Wall Street cerrado", "d": "Cripto sigue operando.", "paso": 2}
+  ], "fuente": "Fuentes: Reserva Federal; Dpto. de Trabajo de EE.UU.; NYSE."},
+  {"tag": "TE PREGUNTAMOS", "bloques": [
+    {"tipo": "titulo", "lineas": [["¿Leíste alguna vez", "iv"], ["una minuta", "iv"], ["de la Fed?", "gold"]], "size": 84, "paso": 0},
+    {"tipo": "texto", "t": "Respondé esta historia.", "color": "champ", "paso": 1}
+  ]}
+ ]}

@@ -1,0 +1,29 @@
+{
+ "slides": [
+  {"tag": "LA SEMANA QUE VIENE", "bloques": [
+    {"tipo": "titulo", "lineas": [["La última", "iv"], ["semana", "iv"], ["del año.", "gold"]], "size": 96},
+    {"tipo": "texto", "t": "Del 28 de diciembre al 1 de enero. Agenda en hora argentina, sin pronósticos.", "color": "champ"}
+  ]},
+  {"tag": "MIÉRCOLES 30", "bloques": [
+    {"tipo": "tarjeta", "n": "1", "t": "Minutas de la Fed", "d": "El detalle de la reunión del 8 y 9 de diciembre, cuando subió la tasa a 4%–4,25%. A las 16:00."},
+    {"tipo": "tarjeta", "n": "2", "t": "PMI oficial de China", "d": "La encuesta a la industria de diciembre. A las 22:30."}
+  ], "fuente": "Fuentes: Reserva Federal; Oficina Nacional de Estadísticas de China."},
+  {"tag": "JUEVES 31", "bloques": [
+    {"tipo": "tarjeta", "n": "1", "t": "Pedidos de subsidio por desempleo", "d": "El dato semanal de EE.UU. A las 10:30."},
+    {"tipo": "tarjeta", "n": "2", "t": "Bonos de EE.UU., media jornada", "d": "Se recomienda cerrar la operatoria a las 16:00."}
+  ], "fuente": "Fuentes: Departamento de Trabajo de EE.UU. (vía Finance Calendar); SIFMA."},
+  {"tag": "VIERNES 1", "bloques": [
+    {"tipo": "tarjeta", "n": "1", "t": "Año Nuevo: Wall Street cerrado", "d": "No operan la bolsa de Nueva York ni el mercado de bonos."},
+    {"tipo": "tarjeta", "n": "2", "t": "Cripto sigue abierto", "d": "Muchos sitios toman el cierre anual a las 00:00 UTC: las 21:00 del 31 en Argentina."}
+  ], "fuente": "Fuentes: NYSE; SIFMA."},
+  {"tag": "QUÉ ES UNA MINUTA", "bloques": [
+    {"tipo": "titulo", "lineas": [["No es una", "iv"], ["decisión nueva.", "gold"]], "size": 92},
+    {"tipo": "texto", "t": "Es el resumen de cómo se discutió la última reunión: qué miraron y en qué no estuvieron de acuerdo.", "size": 40, "wrap": 40},
+    {"tipo": "texto", "t": "Sale unas tres semanas después de cada decisión de tasas.", "color": "champ", "size": 40, "wrap": 40}
+  ]},
+  {"tag": "EN EQTECH", "bloques": [
+    {"tipo": "titulo", "lineas": [["Cerramos el año", "iv"], ["con calendario.", "gold"]], "size": 84},
+    {"tipo": "texto", "t": "El viernes te contamos qué pasó. ¿Qué dato querés que sigamos en 2027? Escribinos por mensaje directo.", "color": "champ"}
+  ]}
+ ]
+}
