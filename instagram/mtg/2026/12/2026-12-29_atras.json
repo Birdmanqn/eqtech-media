@@ -1,0 +1,43 @@
+{
+  "cta": "¿Y a vos qué te pasa con la IA?",
+  "cta_sub": "Contanos en los comentarios · MTG Soluciones IA",
+  "slides": [
+    {
+      "tipo": "portada",
+      "tag": "Lo que sentimos",
+      "titulo": "¿Sentís que con la IA [[te quedás atrás]]?",
+      "sub": "Todas las semanas sale algo nuevo y parece que todos ya lo usan. Menos vos.",
+      "swipe": "Deslizá, no estás solo →"
+    },
+    {
+      "tag": "Nos pasa a muchos",
+      "titulo": "Un 44% se siente [[abrumado]]",
+      "textos": [
+        "Una encuesta les preguntó a 1.020 trabajadores de Estados Unidos cómo viven la presión por aprender y usar IA:"
+      ],
+      "stats": [
+        {"n": "44%", "l": "se siente al menos un poco abrumado por esa presión"},
+        {"n": "44%", "l": "no tiene claro por dónde empezar a aprender"}
+      ],
+      "fuente": "Resume Now, 24/11/2026"
+    },
+    {
+      "tag": "Qué hay detrás",
+      "titulo": "No te falta capacidad, [[te sobra ruido]]",
+      "textos": [
+        "Nadie llega a probar todo lo que sale. Y en las redes se ve lo que salió bien, no las horas de prueba.",
+        "Lo que ya sabés de tu trabajo **sigue valiendo**: es lo que te permite darte cuenta de si la IA respondió bien o mal."
+      ],
+      "nota": "No hace falta saber de IA en general. Alcanza con que te resuelva una cosa tuya."
+    },
+    {
+      "tag": "Cómo lo vemos en MTG",
+      "titulo": "Se empieza [[por una sola cosa]]",
+      "textos": [
+        "**Elegí una tarea** que te canse y se repita, como ordenar notas o redactar un mail.",
+        "**Probala dos semanas** con una sola herramienta, sin cargar datos privados, y revisá siempre el resultado.",
+        "**Si liderás un equipo**, dales tiempo para aprender y decí qué esperás. La IA acompaña, las personas deciden."
+      ]
+    }
+  ]
+}
