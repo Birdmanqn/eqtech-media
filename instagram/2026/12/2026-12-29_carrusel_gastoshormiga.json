@@ -1,0 +1,23 @@
+{"slides": [
+ {"tag": "TU PLATA", "bloques": [
+  {"tipo": "titulo", "lineas": [["¿En qué se", "iv"], ["te va la plata", "iv"], ["sin que te des cuenta?", "gold"]], "size": 82},
+  {"tipo": "texto", "t": "No son los gastos grandes. Son los chiquitos que se repiten.", "color": "champ"}]},
+ {"tag": "GASTOS HORMIGA", "bloques": [
+  {"tipo": "titulo", "lineas": [["Chicos, seguidos", "iv"], ["y casi invisibles.", "gold"]], "size": 82},
+  {"tipo": "texto", "t": "El café al paso, el delivery de los martes, la app que no usás, la comisión de la tarjeta.", "size": 40, "wrap": 40},
+  {"tipo": "texto", "t": "Ninguno solo te cambia el mes. Todos juntos, sí.", "color": "champ", "size": 40, "wrap": 40}]},
+ {"tag": "LA CUENTA", "bloques": [
+  {"tipo": "titulo", "lineas": [["Multiplicalo", "iv"], ["por 12.", "gold"]], "size": 100},
+  {"tipo": "texto", "t": "Un gasto chico se ve distinto cuando lo pasás a número anual.", "size": 40, "wrap": 40},
+  {"tipo": "texto", "t": "Es el mismo gasto, pero ahora lo podés comparar con algo que querés de verdad.", "color": "champ", "size": 40, "wrap": 40}]},
+ {"tag": "CÓMO ENCONTRARLOS", "bloques": [
+  {"tipo": "tarjeta", "n": "1", "t": "Revisá el resumen de la tarjeta", "d": "Marcá todo lo que se repite cada mes."},
+  {"tipo": "tarjeta", "n": "2", "t": "Mirá las suscripciones", "d": "Plataformas, apps, débitos que ya ni recordás."},
+  {"tipo": "tarjeta", "n": "3", "t": "Anotá una semana entera", "d": "Hasta lo más chico. Ahí aparecen."}]},
+ {"tag": "LO EMOCIONAL", "bloques": [
+  {"tipo": "titulo", "lineas": [["No se trata", "iv"], ["de no darte", "iv"], ["ningún gusto.", "gold"]], "size": 90},
+  {"tipo": "texto", "t": "Se trata de elegirlos. Un gasto que decidís a conciencia se disfruta. Uno que se te escapa, no lo disfrutás ni lo notás.", "size": 40, "wrap": 40}]},
+ {"tag": "EN EQTECH", "bloques": [
+  {"tipo": "titulo", "lineas": [["Para empezar 2027:", "iv"], ["mirá a dónde", "iv"], ["se va tu plata.", "gold"]], "size": 82},
+  {"tipo": "texto", "t": "¿Cuál es tu gasto hormiga? Contanos por mensaje directo.", "color": "champ"}]}
+]}

@@ -1,0 +1,13 @@
+{"seg_por_placa": 6.5, "musica": "tools/eqtech_assets/musica/yourtunes-the-corporate-motivation-187027.mp3",
+ "placas": [
+ {"tag": "TU PLATA", "bloques": [
+  {"tipo": "titulo", "lineas": [["Gastos", "iv"], ["hormiga.", "gold"]], "size": 110, "paso": 0},
+  {"tipo": "texto", "t": "Chicos, seguidos y casi invisibles.", "color": "champ", "paso": 1}]},
+ {"tag": "CÓMO ENCONTRARLOS", "bloques": [
+  {"tipo": "tarjeta", "n": "1", "t": "El resumen de la tarjeta", "d": "Marcá lo que se repite.", "paso": 0},
+  {"tipo": "tarjeta", "n": "2", "t": "Las suscripciones", "d": "Las que ya ni usás.", "paso": 1},
+  {"tipo": "tarjeta", "n": "3", "t": "Multiplicá por 12", "d": "Y miralo en número anual.", "paso": 2}]},
+ {"tag": "TE PREGUNTAMOS", "bloques": [
+  {"tipo": "titulo", "lineas": [["¿Cuál es", "iv"], ["tu gasto", "iv"], ["hormiga?", "gold"]], "size": 104, "paso": 0},
+  {"tipo": "texto", "t": "Respondé esta historia y contanos.", "color": "champ", "paso": 1}]}
+ ]}
