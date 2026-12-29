@@ -1,0 +1,13 @@
+{
+  "etiqueta": "Lo que sentimos · IA",
+  "gancho": "¿Te pasa que con la IA [[te quedás atrás?]]",
+  "puntos_etiqueta": "Nos pasa a muchos",
+  "puntos": [
+    {"t": "44% se abruma", "s": "Por la presión de aprender y usar IA (EE.UU.)"},
+    {"t": "Te sobra ruido", "s": "Nadie llega a probar todo lo que sale"},
+    {"t": "Elegí una tarea", "s": "Probá dos semanas, sin cargar datos privados"}
+  ],
+  "remate": "Empezá por [[una sola cosa.]]",
+  "fuente": "Resume Now, 24/11/2026",
+  "cierre": "¿Y a vos [[qué te pasa]] con la IA? Contanos."
+}
