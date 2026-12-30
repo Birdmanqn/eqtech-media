@@ -1,0 +1,45 @@
+{
+  "slides": [
+    {
+      "tipo": "portada",
+      "tag": "Vacaciones · IA en tu empresa",
+      "titulo": "¿Y si el que sabe [[está de vacaciones]]?",
+      "sub": "Cómo usar IA para que tu equipo encuentre la respuesta en los manuales y procedimientos de la empresa.",
+      "swipe": "Deslizá para ver el paso a paso →"
+    },
+    {
+      "tag": "Qué es",
+      "titulo": "Preguntarle a [[tus propios papeles]]",
+      "textos": [
+        "Alguien escribe: “¿cómo se da de alta un proveedor?”. La IA busca en los documentos de la empresa, responde en simple y **muestra de dónde lo sacó**.",
+        "Hoy esa búsqueda se come buena parte de la semana:"
+      ],
+      "stats": [
+        {"n": "25%", "l": "del tiempo de trabajo se va en buscar respuestas"},
+        {"n": "53%", "l": "solo consigue el dato si pregunta o pide una reunión"}
+      ],
+      "fuente": "Encuesta de Atlassian (vende software para equipos) a 12.000 trabajadores de oficina, vía diginomica, 03/04/2025"
+    },
+    {
+      "tag": "Paso a paso",
+      "titulo": "Cómo lo [[encaramos en MTG]]",
+      "lista": [
+        "Vemos qué se pregunta siempre y quién lo contesta",
+        "Arrancamos con un solo sector y sus documentos al día",
+        "Cada persona consulta solo lo que tiene permiso de ver",
+        "Medimos cuántas dudas se resuelven sin interrumpir a nadie"
+      ],
+      "nota": "Si la respuesta no está en los documentos, la IA tiene que decirlo y derivar a una persona. Eso se prueba antes de arrancar."
+    },
+    {
+      "tag": "Qué hacer",
+      "titulo": "Antes de que [[alguien se tome licencia]]",
+      "lista": [
+        "Anotá las diez preguntas que más le hacen a esa persona",
+        "Pedile que las conteste en un audio y pasalo a texto",
+        "Guardá todo en una sola carpeta y archivá aparte las versiones viejas",
+        "No anotes claves ahí: van en un gestor de contraseñas"
+      ]
+    }
+  ]
+}
