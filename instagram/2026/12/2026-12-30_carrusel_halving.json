@@ -1,0 +1,173 @@
+{
+ "slides": [
+  {
+   "tag": "CRIPTO EN SIMPLE",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "¿Qué es el",
+       "iv"
+      ],
+      [
+       "halving?",
+       "gold"
+      ]
+     ],
+     "size": 100
+    },
+    {
+     "tipo": "texto",
+     "t": "Cada cuatro años, más o menos, Bitcoin corta a la mitad algo clave. Te contamos qué.",
+     "color": "champ"
+    }
+   ]
+  },
+  {
+   "tag": "LA IDEA",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Menos bitcoin",
+       "iv"
+      ],
+      [
+       "nuevo.",
+       "gold"
+      ]
+     ],
+     "size": 100
+    },
+    {
+     "tipo": "texto",
+     "t": "Los mineros validan los bloques de transacciones y, como premio, reciben bitcoins recién creados.",
+     "size": 40,
+     "wrap": 40
+    },
+    {
+     "tipo": "texto",
+     "t": "El halving corta ese premio a la mitad. Pasa cada 210.000 bloques y está escrito en el código desde el inicio.",
+     "color": "champ",
+     "size": 40,
+     "wrap": 40
+    }
+   ]
+  },
+  {
+   "tag": "LA HISTORIA",
+   "bloques": [
+    {
+     "tipo": "tarjeta",
+     "n": "1",
+     "t": "2012 y 2016",
+     "d": "De 50 a 25 BTC por bloque, y después de 25 a 12,5."
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "2",
+     "t": "2020",
+     "d": "De 12,5 a 6,25 BTC por bloque."
+    },
+    {
+     "tipo": "tarjeta",
+     "n": "3",
+     "t": "Abril de 2024",
+     "d": "De 6,25 a 3,125 BTC, en el bloque 840.000."
+    }
+   ],
+   "fuente": "Fuente: The Block (20/4/2024)"
+  },
+  {
+   "tag": "LOS NÚMEROS",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "21 millones.",
+       "gold"
+      ],
+      [
+       "Ni uno más.",
+       "iv"
+      ]
+     ],
+     "size": 92
+    },
+    {
+     "tipo": "texto",
+     "t": "Es el máximo de bitcoins que puede existir. Hoy ya circulan más de 20,1 millones: cerca del 96%.",
+     "size": 40,
+     "wrap": 40
+    },
+    {
+     "tipo": "texto",
+     "t": "Como el premio se achica cada cuatro años, el último bitcoin se emitiría recién alrededor de 2140.",
+     "color": "champ",
+     "size": 40,
+     "wrap": 40
+    }
+   ],
+   "fuente": "Fuentes: CoinMarketCap (30/12/2026), The Block (20/4/2024)"
+  },
+  {
+   "tag": "LO QUE NO ES",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Una regla,",
+       "iv"
+      ],
+      [
+       "no una promesa.",
+       "gold"
+      ]
+     ],
+     "size": 88
+    },
+    {
+     "tipo": "texto",
+     "t": "El halving cambia cuántos bitcoins nuevos se crean. No dice nada seguro sobre el precio, que depende de muchas otras cosas.",
+     "size": 38,
+     "wrap": 42
+    },
+    {
+     "tipo": "texto",
+     "t": "Lo que sí cambia es concreto: los mineros reciben la mitad de bitcoins nuevos por bloque, además de las comisiones.",
+     "color": "champ",
+     "size": 38,
+     "wrap": 42
+    }
+   ]
+  },
+  {
+   "tag": "EN EQTECH",
+   "bloques": [
+    {
+     "tipo": "titulo",
+     "lineas": [
+      [
+       "Entender",
+       "iv"
+      ],
+      [
+       "antes de opinar.",
+       "gold"
+      ]
+     ],
+     "size": 88
+    },
+    {
+     "tipo": "texto",
+     "t": "¿Qué otro concepto cripto querés que expliquemos? Contanos por mensaje directo.",
+     "color": "champ"
+    }
+   ]
+  }
+ ]
+}

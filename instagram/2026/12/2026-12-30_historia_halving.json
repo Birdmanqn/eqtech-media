@@ -1,0 +1,16 @@
+{"seg_por_placa": 6.5, "musica": "tools/eqtech_assets/musica/spoot-soft-corporate-12038.mp3",
+ "placas": [
+  {"tag": "CRIPTO EN SIMPLE", "bloques": [
+    {"tipo": "titulo", "lineas": [["¿Qué es el", "iv"], ["halving?", "gold"]], "size": 100, "paso": 0},
+    {"tipo": "texto", "t": "Cada cuatro años, Bitcoin corta a la mitad su emisión nueva.", "color": "champ", "paso": 1}
+  ]},
+  {"tag": "EN NÚMEROS", "bloques": [
+    {"tipo": "tarjeta", "n": "1", "t": "210.000 bloques", "d": "Cada cuánto llega un halving.", "paso": 0},
+    {"tipo": "tarjeta", "n": "2", "t": "3,125 BTC", "d": "El premio por bloque desde 2024.", "paso": 1},
+    {"tipo": "tarjeta", "n": "3", "t": "21 millones", "d": "El máximo que puede existir.", "paso": 2}
+  ]},
+  {"tag": "TU TURNO", "bloques": [
+    {"tipo": "titulo", "lineas": [["Una regla,", "iv"], ["no una promesa.", "gold"]], "size": 88, "paso": 0},
+    {"tipo": "texto", "t": "¿Sabías que Bitcoin tiene un tope de 21 millones? Respondé esta historia.", "color": "champ", "paso": 1}
+  ]}
+ ]}

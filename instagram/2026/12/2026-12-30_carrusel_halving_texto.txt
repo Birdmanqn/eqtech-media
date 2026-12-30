@@ -1,0 +1,18 @@
+¿Qué es el halving de Bitcoin? ⛏️
+
+Es una regla que está en el código de Bitcoin desde el primer día. Los mineros validan los bloques de transacciones y reciben bitcoins nuevos como premio. Cada 210.000 bloques, más o menos cada cuatro años, ese premio se corta a la mitad.
+
+🔹 Pasó cuatro veces: 2012, 2016, 2020 y abril de 2024.
+🔹 El premio arrancó en 50 BTC por bloque y hoy es de 3,125 BTC.
+🔹 Nunca va a haber más de 21 millones de bitcoins. Ya circulan más de 20,1 millones.
+🔹 Por cómo se achica el premio, el último bitcoin se emitiría alrededor de 2140.
+
+Ojo con lo que no es: el halving cambia cuántos bitcoins nuevos se crean, pero no dice nada seguro sobre el precio.
+
+¿Habías escuchado hablar del halving? ¿Qué otro concepto cripto querés que expliquemos? Contanos en los comentarios o por mensaje directo.
+
+Fuentes: The Block (20/4/2024), CoinMarketCap (30/12/2026).
+
+#Bitcoin #Halving #CriptoEnSimple #EducacionFinanciera #EQTech
+
+⚠️ Contenido informativo. No constituye recomendación de inversión.
