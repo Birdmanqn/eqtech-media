@@ -1,0 +1,13 @@
+{
+  "etiqueta": "IA en tu empresa · Vacaciones",
+  "gancho": "¿Y si el que sabe [[está de vacaciones]]?",
+  "puntos_etiqueta": "Preguntale a tus papeles",
+  "puntos": [
+    {"t": "25% del tiempo", "s": "Se va en buscar respuestas en el trabajo"},
+    {"t": "La IA busca", "s": "Lee tus manuales y muestra la fuente"},
+    {"t": "Con permisos", "s": "Cada uno consulta solo lo que puede ver"}
+  ],
+  "remate": "Si no está escrito, [[deriva a una persona]]",
+  "fuente": "Encuesta de Atlassian, vía diginomica, 03/04/2025",
+  "cierre": "Te ayudamos a [[arrancar]] con un solo sector."
+}
