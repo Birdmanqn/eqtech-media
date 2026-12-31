@@ -1,0 +1,29 @@
+{"slides": [
+ {"tag": "PLATA Y EMOCIONES", "bloques": [
+  {"tipo": "titulo", "lineas": [["¿Otra vez", "iv"], ["el mismo", "iv"], ["propósito?", "gold"]], "size": 96},
+  {"tipo": "texto", "t": "\"Este año ahorro.\" Lo dijiste el año pasado, y el anterior. No es falta de ganas.", "color": "champ"}
+ ]},
+ {"tag": "EL ARRANQUE", "bloques": [
+  {"tipo": "titulo", "lineas": [["El 1 de enero", "iv"], ["empuja.", "gold"]], "size": 92},
+  {"tipo": "texto", "t": "Investigadores de Wharton lo llamaron \"efecto nuevo comienzo\": después de fechas como Año Nuevo o un cumpleaños, más gente arranca sus metas.", "size": 38, "wrap": 42},
+  {"tipo": "texto", "t": "Sienten que lo de antes quedó atrás.", "color": "champ", "size": 38, "wrap": 42}
+ ], "fuente": "Fuente: Dai, Milkman y Riis, Management Science (2014)."},
+ {"tag": "POR QUÉ SE CAE", "bloques": [
+  {"tipo": "tarjeta", "n": "1", "t": "Todo o nada", "d": "Un mes que no ahorrás y sentís que ya fallaste."},
+  {"tipo": "tarjeta", "n": "2", "t": "Metas difusas", "d": "\"Ordenar mis finanzas\" no dice qué hacer el lunes."},
+  {"tipo": "tarjeta", "n": "3", "t": "Demasiadas a la vez", "d": "Ahorrar, salir de deudas e invertir, todo en enero."}
+ ]},
+ {"tag": "LO QUE AYUDA", "bloques": [
+  {"tipo": "tarjeta", "n": "1", "t": "Una sola meta", "d": "La que más te importa hoy."},
+  {"tipo": "tarjeta", "n": "2", "t": "Un primer paso chico", "d": "Algo que puedas hacer esta semana."},
+  {"tipo": "tarjeta", "n": "3", "t": "Fechas para revisar", "d": "Cada mes es un nuevo comienzo, no solo enero."}
+ ]},
+ {"tag": "LO EMOCIONAL", "bloques": [
+  {"tipo": "titulo", "lineas": [["Fallar un mes", "iv"], ["no es fallar", "iv"], ["el año.", "gold"]], "size": 88},
+  {"tipo": "texto", "t": "La culpa hace que abandonemos. Volver a empezar sin castigarte es parte del plan.", "size": 40, "wrap": 40}
+ ]},
+ {"tag": "EN EQTECH", "bloques": [
+  {"tipo": "titulo", "lineas": [["Menos promesas,", "iv"], ["más primeros pasos.", "gold"]], "size": 80},
+  {"tipo": "texto", "t": "¿Cuál es tu propósito con la plata para 2027? Contanos por mensaje directo.", "color": "champ"}
+ ]}
+]}

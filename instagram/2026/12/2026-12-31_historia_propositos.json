@@ -1,0 +1,13 @@
+{"seg_por_placa": 6.5, "musica": "tools/eqtech_assets/musica/yourtunes-inspiring-energetic-and-uplifting-sports-330672.mp3",
+ "placas": [
+  {"tag": "PLATA Y EMOCIONES", "bloques": [
+   {"tipo": "titulo", "lineas": [["¿Otra vez", "iv"], ["el mismo", "iv"], ["propósito?", "gold"]], "size": 104, "paso": 0},
+   {"tipo": "texto", "t": "No es falta de ganas. Es cómo lo planteamos.", "color": "champ", "paso": 1}]},
+  {"tag": "LO QUE AYUDA", "bloques": [
+   {"tipo": "tarjeta", "n": "1", "t": "Una sola meta", "d": "La que más te importa hoy.", "paso": 0},
+   {"tipo": "tarjeta", "n": "2", "t": "Un paso chico", "d": "Algo que puedas hacer esta semana.", "paso": 1},
+   {"tipo": "tarjeta", "n": "3", "t": "Sin culpa", "d": "Fallar un mes no es fallar el año.", "paso": 2}]},
+  {"tag": "TU TURNO", "bloques": [
+   {"tipo": "titulo", "lineas": [["¿Cuál es", "iv"], ["tu propósito", "iv"], ["con la plata?", "gold"]], "size": 92, "paso": 0},
+   {"tipo": "texto", "t": "¿Qué querés lograr con tu plata en 2027? Respondé esta historia.", "color": "champ", "paso": 1}]}
+ ]}
