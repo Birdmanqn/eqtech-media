@@ -1,0 +1,45 @@
+{
+  "cta": "¿Y a vos qué te pasa con la IA?",
+  "cta_sub": "Contanos en los comentarios · MTG Soluciones IA",
+  "slides": [
+    {
+      "tipo": "portada",
+      "tag": "La IA y vos",
+      "titulo": "¿Armarías tus propósitos de 2027 [[con la IA]]?",
+      "sub": "Hoy a la noche se brinda y se promete. Este año, la lista también se puede charlar con ella.",
+      "swipe": "Deslizá antes del brindis →"
+    },
+    {
+      "tag": "Una buena noticia",
+      "titulo": "Los propósitos se cumplen [[más de lo que creés]]",
+      "textos": [
+        "En Suecia siguieron durante un año a personas que se habían propuesto algo. Esta parte contó que lo seguía cumpliendo:"
+      ],
+      "stats": [
+        {"n": "81%", "l": "a fines de enero, del todo o en parte"},
+        {"n": "59,4%", "l": "después de doce meses"}
+      ],
+      "nota": "Fueron voluntarios y contaron ellos mismos cómo les fue. Aun así, da ánimo.",
+      "fuente": "Universidad de Estocolmo (PLOS One), 28/12/2026"
+    },
+    {
+      "tag": "Dónde entra la IA",
+      "titulo": "Ahora van a probar con [[un coach de IA]]",
+      "textos": [
+        "El mismo equipo quiere ver qué pasa si una IA ayuda a definir la meta y después **pregunta cómo venís** durante todo 2027. Si sirve o no, todavía no se sabe.",
+        "Si querés hacer tu propia prueba, pedile algo así:"
+      ],
+      "nota": "“Quiero lograr esto en 2027. Haceme cinco preguntas y ayudame a elegir un primer paso para esta semana”.",
+      "fuente": "Universidad de Estocolmo, 28/12/2026"
+    },
+    {
+      "tag": "Cómo lo vemos en MTG",
+      "titulo": "La IA te ordena, [[el paso lo das vos]]",
+      "textos": [
+        "**Pedile** que baje una idea grande a pasos chicos y que te ayude a revisarlos cada mes.",
+        "**No le cuentes** claves, datos bancarios ni detalles de salud que no quieras compartir.",
+        "**El brindis**, con los tuyos. Gracias por acompañarnos este año. ¡Feliz 2027!"
+      ]
+    }
+  ]
+}
