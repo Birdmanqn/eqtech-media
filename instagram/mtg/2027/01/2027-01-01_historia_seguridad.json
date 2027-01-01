@@ -1,0 +1,13 @@
+{
+  "etiqueta": "Resumen de seguridad · La semana",
+  "gancho": "¿Hace cuánto no se [[actualiza]] tu servidor?",
+  "puntos_etiqueta": "Lo que pasó esta semana",
+  "puntos": [
+    {"t": "Entraron por la impresión", "s": "PaperCut corrigió 7 fallas: actualizalo"},
+    {"t": "Engañaron a dos empleados", "s": "A Zoho le copiaron datos de clientes"},
+    {"t": "Apagar para frenar", "s": "Phoenix Contact desconectó sistemas"}
+  ],
+  "remate": "¿Un mail pide un pago? [[Confirmalo por teléfono.]]",
+  "fuente": "SecurityWeek, 29 y 31/12/2026",
+  "cierre": "Te ayudamos a [[empezar el año]] con tus sistemas al día."
+}
