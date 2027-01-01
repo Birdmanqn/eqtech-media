@@ -1,0 +1,31 @@
+{
+ "slides": [
+  {"tag": "RESUMEN DE LA SEMANA", "bloques": [
+    {"tipo": "titulo", "lineas": [["Lo que pasó", "iv"], ["esta", "iv"], ["semana.", "gold"]], "size": 104},
+    {"tipo": "texto", "t": "Del 28 al 31 de diciembre, la última semana de 2026. Esto es lo que pasó.", "color": "champ"}
+  ]},
+  {"tag": "MIÉRCOLES 30 · LA FED", "bloques": [
+    {"tipo": "titulo", "lineas": [["Casi todos ven", "iv"], ["más subas.", "gold"]], "size": 96},
+    {"tipo": "texto", "t": "Según las minutas de su reunión del 9/12, casi todos los funcionarios de la Fed ven probable seguir subiendo la tasa en 2027. Hoy está en 4%–4,25%.", "size": 40, "wrap": 40}
+  ], "fuente": "Fuentes: minutas de la Reserva Federal; TheStreet; Korea Times, 30-31/12/2026."},
+  {"tag": "WALL STREET · 2026", "bloques": [
+    {"tipo": "tarjeta", "n": "1", "t": "S&P 500: +6,1% en el año", "d": "Cerró en 7.265,61 el jueves 31."},
+    {"tipo": "tarjeta", "n": "2", "t": "Nasdaq: +5,4%", "d": "Cerró en 24.493,17."},
+    {"tipo": "tarjeta", "n": "3", "t": "Dow Jones: +3,0%", "d": "Cerró en 49.520,78. Las bolsas bajaron los cuatro días de la semana."}
+  ], "fuente": "Fuente: AP, 31/12/2026."},
+  {"tag": "CRIPTO", "bloques": [
+    {"tipo": "titulo", "lineas": [["Bitcoin: segundo", "iv"], ["año en rojo.", "gold"]], "size": 88},
+    {"tipo": "texto", "t": "Es la primera vez que le pasa dos años seguidos. En 2026 cayó cerca de 44%.", "size": 36, "wrap": 44},
+    {"tipo": "tarjeta", "n": "₿", "t": "Bitcoin: USD 49.483", "d": "−1,4% en 7 días."},
+    {"tipo": "tarjeta", "n": "Ξ", "t": "Ethereum: USD 1.614", "d": "+0,6% en 7 días."}
+  ], "fuente": "Fuentes: CoinMarketCap, 1/1/2027, 8:32 (ART); CoinGlass vía CriptoNoticias."},
+  {"tag": "ARGENTINA Y LA REGIÓN", "bloques": [
+    {"tipo": "tarjeta", "n": "1", "t": "Ciudadanía por inversión", "d": "Argentina la reglamentó: USD 500.000 de aporte. Los pagos en cripto no cuentan."},
+    {"tipo": "tarjeta", "n": "2", "t": "Colombia: ley firmada", "d": "Impuesto único del 5% a cripto no declaradas, sobre su valor al 1/1/2027."}
+  ], "fuente": "Fuentes: Boletín Oficial (Res. 2274/2026), 29/12; El Tiempo; La República."},
+  {"tag": "EN RESUMEN", "bloques": [
+    {"tipo": "titulo", "lineas": [["Así cerró", "iv"], ["2026.", "gold"]], "size": 104},
+    {"tipo": "texto", "t": "Gracias por leernos este año. ¿Qué tema querés que sigamos en 2027? Escribinos por mensaje directo.", "color": "champ", "size": 40, "wrap": 40}
+  ]}
+ ]
+}

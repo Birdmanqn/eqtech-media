@@ -1,0 +1,19 @@
+{
+ "seg_por_placa": 6.5,
+ "musica": "tools/eqtech_assets/musica/yourtunes-digital-corporate-technology-135523.mp3",
+ "placas": [
+  {"tag": "RESUMEN DE LA SEMANA", "bloques": [
+    {"tipo": "titulo", "lineas": [["Lo que pasó", "iv"], ["esta", "iv"], ["semana.", "gold"]], "size": 104, "paso": 0},
+    {"tipo": "texto", "t": "Del 28 al 31 de diciembre.", "color": "champ", "paso": 1}
+  ]},
+  {"tag": "LOS DATOS", "bloques": [
+    {"tipo": "tarjeta", "n": "Mi", "t": "Fed: más subas en 2027", "d": "Lo ven casi todos, según las minutas.", "paso": 0},
+    {"tipo": "tarjeta", "n": "Ju", "t": "S&P 500: +6,1% en 2026", "d": "Cierre del 31/12.", "paso": 1},
+    {"tipo": "tarjeta", "n": "₿", "t": "Bitcoin: USD 49.483", "d": "Segundo año seguido en rojo.", "paso": 2}
+  ], "fuente": "Fuentes: Reserva Federal; AP; CoinMarketCap, 1/1/2027."},
+  {"tag": "EN EQTECH", "bloques": [
+    {"tipo": "titulo", "lineas": [["Informarse", "iv"], ["no es adivinar.", "gold"]], "size": 96, "paso": 0},
+    {"tipo": "texto", "t": "Mirá el carrusel completo en el perfil.", "color": "champ", "paso": 1}
+  ]}
+ ]
+}
