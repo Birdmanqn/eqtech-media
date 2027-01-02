@@ -1,0 +1,46 @@
+{
+  "cta": "¿Querés saber cómo aplica en tu empresa?",
+  "cta_sub": "Escribinos por mensaje directo · MTG Soluciones IA",
+  "slides": [
+    {
+      "tipo": "portada",
+      "tag": "¿Mito o verdad?",
+      "titulo": "“El celular [[me escucha]] para venderme”",
+      "sub": "Hablás de un viaje en la mesa y al rato te aparece un aviso de pasajes. ¿Casualidad o alguien está escuchando?",
+      "swipe": "Deslizá para ver la respuesta →"
+    },
+    {
+      "tag": "La respuesta",
+      "titulo": "[[Mito]], con lo que se sabe hasta hoy",
+      "textos": [
+        "No sos el único que lo piensa: en una encuesta a 1.000 adultos de EE.UU., el **70%** cree que su teléfono lo escucha para mostrarle avisos.",
+        "Pero cuando, en 2018, investigadores de la Universidad Northeastern revisaron miles de aplicaciones de Android, esto encontraron:"
+      ],
+      "stats": [
+        {"n": "17.000", "l": "aplicaciones analizadas"},
+        {"n": "0", "l": "activaron el micrófono a escondidas"}
+      ],
+      "fuente": "Vibe/Pollfish, 30/09/2026 · Northeastern, 06/07/2018"
+    },
+    {
+      "tag": "El caso",
+      "titulo": "Vendían “escucha” y era [[una lista de mails]]",
+      "textos": [
+        "Tres empresas de EE.UU. ofrecían publicidad basada en conversaciones captadas por celulares y parlantes.",
+        "Según el organismo que defiende a los consumidores, **no escuchaban a nadie**: revendían listas de correos. Acordaron pagar US$ 930.000."
+      ],
+      "nota": "¿Y entonces cómo aciertan? Con las páginas que visitás, lo que comprás, tu actividad en redes y los datos que comparten tus aplicaciones.",
+      "fuente": "Comisión Federal de Comercio de EE.UU. (FTC), 21/05/2026"
+    },
+    {
+      "tag": "Qué hacer",
+      "titulo": "Menos miedo, [[más control]]",
+      "lista": [
+        "Revisá qué aplicaciones pueden usar el micrófono y la ubicación",
+        "Borrá las que no usás, sobre todo en celulares de trabajo",
+        "Limitá los avisos personalizados en tu cuenta de Google o Apple",
+        "Si te ofrecen publicidad “que escucha”, desconfiá"
+      ]
+    }
+  ]
+}
