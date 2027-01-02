@@ -1,0 +1,22 @@
+{
+  "etiqueta": "¿Mito o verdad? · Privacidad",
+  "gancho": "¿Tu celular [[te escucha]] para venderte cosas?",
+  "puntos_etiqueta": "Mito, con lo que se sabe hoy",
+  "puntos": [
+    {
+      "t": "70% lo cree",
+      "s": "En una encuesta a 1.000 adultos de EE.UU."
+    },
+    {
+      "t": "17.000 apps",
+      "s": "En 2018, ninguna escuchaba a escondidas"
+    },
+    {
+      "t": "¿Cómo aciertan?",
+      "s": "Con lo que visitás, comprás y compartís"
+    }
+  ],
+  "remate": "Menos miedo, [[más control.]]",
+  "fuente": "Vibe/Pollfish, 30/09/2026 · Northeastern, 06/07/2018",
+  "cierre": "¿Ya revisaste qué apps usan [[tu micrófono]]?"
+}
